@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Smart Pill | Pree Simphliphan</title>
+  <meta name="description" content="I wrote RTOS firmware for an ESP32 diagnostic capsule prototype that reported temperature, light, battery voltage, and tilt." />
+  <link rel="canonical" href="https://preespp.github.io/all-projects/src/smart_pill/" />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://preespp.github.io/all-projects/src/smart_pill/" />
+  <meta property="og:title" content="Smart Pill | Pree Simphliphan" />
+  <meta property="og:description" content="I wrote RTOS firmware for an ESP32 diagnostic capsule prototype that reported temperature, light, battery voltage, and tilt." />
+  <meta property="og:image" content="https://preespp.github.io/all-projects/src/smart_pill/cover.webp" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="stylesheet" href="../../styles.css" />
+  <link rel="stylesheet" href="../../portfolio.css" />
+  <script src="../../script.js" defer></script>
+</head>
+<body class="light portfolio-page" id="top">
+  <a class="portfolio-skip" href="#main">Skip to content</a>
+  <header class="portfolio-header">
+    <div class="portfolio-header-inner">
+      <a class="portfolio-brand" href="https://preespp.github.io/">Pree Simphliphan</a>
+      <nav class="portfolio-nav" aria-label="Main navigation">
+        <a href="../../index.html">All Projects</a>
+        <a href="../../mechanical-design/">CAD</a>
+        <button type="button" class="portfolio-theme" aria-label="toggle theme" aria-pressed="false">
+          <span id="btn-theme" aria-hidden="true">☾</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <p class="case-back"><a class="text-link" href="../../index.html">Back to All Projects</a></p>
+    <div class="case-lead">
+      <div>
+        <p class="portfolio-label">Smart and Connected Systems coursework</p>
+        <h1>Smart Pill</h1>
+        <p class="case-summary">I wrote RTOS firmware for an ESP32 diagnostic capsule prototype that reported temperature, light, battery voltage, and tilt.</p>
+        <dl class="case-meta">
+          <div><dt>Dates</dt><dd>Fall 2024</dd></div>
+        </dl>
+      </div>
+      <figure class="case-figure">
+        <img src="cover.webp" alt="Smart Pill bench prototype with wired sensors on a breadboard" />
+        <figcaption>Bench prototype for the Smart Pill sensor system.</figcaption>
+      </figure>
+    </div>
+    <section class="case-section">
+      <h2>Sensor sampling and reporting</h2>
+      <p>Smart Pill was an ingestible medical sensor project built around an ESP32-based diagnostic pill concept. The system was designed to measure multiple sensor values, report them periodically, and present the data in engineering units over a serial interface.</p>
+      <ul>
+        <li>Developed an embedded system using ESP32 for a diagnostic pill to read, log, and display sensor data in real time.</li>
+        <li>Implemented periodic two-second cycles to measure and report temperature, light levels, battery voltage, and tilt.</li>
+        <li>Designed the real-time functionality using an RTOS, hardware interfaces, a voltage divider, and I/O interrupts.</li>
+      </ul>
+      <details>
+        <summary>Skills and tools</summary>
+        <ul>
+          <li>RTOS-based embedded firmware design.</li>
+          <li>Sensor interfacing and engineering unit conversion.</li>
+          <li>Real-time diagnostics and serial reporting.</li>
+        </ul>
+      </details>
+      <ul class="case-links">
+        <li><a class="text-link" href="https://www.youtube.com/watch?v=wW85rFG0jRQ">Presentation</a></li>
+        <li><a class="text-link" href="https://www.youtube.com/watch?v=GyBxElQSUrc">Demo</a></li>
+      </ul>
+      <div class="evidence-grid">
+        <figure class="case-figure">
+          <img src="../smart_connected_systems/group.JPG" alt="smart and connected systems group" loading="lazy" decoding="async" />
+          <figcaption>Team photo from the Smart and Connected Systems course.</figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+  <footer class="portfolio-footer">
+    <a class="text-link" href="https://preespp.github.io/">Portfolio home</a>
+    <a class="text-link" href="#top">Back to top</a>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Distributed E-Voting System | Pree Simphliphan</title>
+  <meta name="description" content="I built an electronic voting prototype with NFC fobs, infrared communication, and coordinator failover." />
+  <link rel="canonical" href="https://preespp.github.io/all-projects/src/distributed_e_voting/" />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://preespp.github.io/all-projects/src/distributed_e_voting/" />
+  <meta property="og:title" content="Distributed E-Voting System | Pree Simphliphan" />
+  <meta property="og:description" content="I built an electronic voting prototype with NFC fobs, infrared communication, and coordinator failover." />
+  <meta property="og:image" content="https://preespp.github.io/all-projects/src/distributed_e_voting/cover.webp" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="stylesheet" href="../../styles.css" />
+  <link rel="stylesheet" href="../../portfolio.css" />
+  <script src="../../script.js" defer></script>
+</head>
+<body class="light portfolio-page" id="top">
+  <a class="portfolio-skip" href="#main">Skip to content</a>
+  <header class="portfolio-header">
+    <div class="portfolio-header-inner">
+      <a class="portfolio-brand" href="https://preespp.github.io/">Pree Simphliphan</a>
+      <nav class="portfolio-nav" aria-label="Main navigation">
+        <a href="../../index.html">All Projects</a>
+        <a href="../../mechanical-design/">CAD</a>
+        <button type="button" class="portfolio-theme" aria-label="toggle theme" aria-pressed="false">
+          <span id="btn-theme" aria-hidden="true">☾</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <p class="case-back"><a class="text-link" href="../../index.html">Back to All Projects</a></p>
+    <div class="case-lead">
+      <div>
+        <p class="portfolio-label">Smart and Connected Systems coursework</p>
+        <h1>Distributed E-Voting System</h1>
+        <p class="case-summary">I built an electronic voting prototype with NFC fobs, infrared communication, and coordinator failover.</p>
+        <dl class="case-meta">
+          <div><dt>Dates</dt><dd>Fall 2024</dd></div>
+        </dl>
+      </div>
+      <figure class="case-figure">
+        <img src="cover.webp" alt="Breadboard-based e-voting prototype connected to a laptop" />
+        <figcaption>Bench testing the e-voting prototype.</figcaption>
+      </figure>
+    </div>
+    <section class="case-section">
+      <h2>Vote transmission and coordinator failover</h2>
+      <p>This project explored distributed system behavior through an electronic voting system that used NFC-enabled fobs and IR communication for vote transmission. The design emphasized resilience by handling coordinator failure and preserving system continuity.</p>
+      <ul>
+        <li>Designed an electronic voting system using NFC-enabled fob devices and IR communication.</li>
+        <li>Implemented the Bully algorithm for coordinator election.</li>
+        <li>Developed a Node.js server on Raspberry Pi for vote logging, tabulation, and web visualization.</li>
+      </ul>
+      <details>
+        <summary>Skills and tools</summary>
+        <ul>
+          <li>Distributed systems concepts such as leader election and resilience.</li>
+          <li>Embedded-to-server communication design.</li>
+          <li>Building visualization tools for networked systems.</li>
+        </ul>
+      </details>
+      <ul class="case-links">
+        <li><a class="text-link" href="https://youtu.be/MBqvb3oTLFw">Presentation</a></li>
+        <li><a class="text-link" href="https://youtube.com/shorts/WIq_jFthad4">Demo</a></li>
+      </ul>
+      <div class="evidence-grid">
+        <figure class="case-figure">
+          <img src="../smart_connected_systems/evoting_dashboard.png" alt="e-voting dashboard" loading="lazy" decoding="async" />
+          <figcaption>E-voting dashboard and visualization.</figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+  <footer class="portfolio-footer">
+    <a class="text-link" href="https://preespp.github.io/">Portfolio home</a>
+    <a class="text-link" href="#top">Back to top</a>
+  </footer>
+</body>
+</html>

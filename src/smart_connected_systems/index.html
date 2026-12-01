@@ -3,13 +3,13 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Indoor Robot Navigation &amp; Connected Systems | Pree Simphliphan</title>
-  <meta name="description" content="I built ESP32 control firmware for an indoor robot and tested its motion with OptiTrack. The course also included four connected-device prototypes." />
+  <title>Indoor Robot Navigation | Pree Simphliphan</title>
+  <meta name="description" content="I built ESP32 control firmware for an indoor robot and tested its motion with OptiTrack." />
   <link rel="canonical" href="https://preespp.github.io/all-projects/src/smart_connected_systems/" />
   <meta property="og:type" content="article" />
   <meta property="og:url" content="https://preespp.github.io/all-projects/src/smart_connected_systems/" />
-  <meta property="og:title" content="Indoor Robot Navigation &amp; Connected Systems | Pree Simphliphan" />
-  <meta property="og:description" content="I built ESP32 control firmware for an indoor robot and tested its motion with OptiTrack. The course also included four connected-device prototypes." />
+  <meta property="og:title" content="Indoor Robot Navigation | Pree Simphliphan" />
+  <meta property="og:description" content="I built ESP32 control firmware for an indoor robot and tested its motion with OptiTrack." />
   <meta property="og:image" content="https://preespp.github.io/all-projects/src/smart_connected_systems/cover.webp" />
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="stylesheet" href="../../styles.css" />
@@ -35,8 +35,8 @@
     <div class="case-lead">
       <div>
         <p class="portfolio-label">Smart and Connected Systems coursework</p>
-        <h1>Indoor Robot Navigation &amp; Connected Systems</h1>
-        <p class="case-summary">I built ESP32 control firmware for an indoor robot and tested its motion with OptiTrack. The course also included four connected-device prototypes.</p>
+        <h1>Indoor Robot Navigation</h1>
+        <p class="case-summary">I built ESP32 control firmware for an indoor robot and tested its motion with OptiTrack.</p>
         <dl class="case-meta">
           <div><dt>Dates</dt><dd>Fall 2024</dd></div>
         </dl>
@@ -47,10 +47,11 @@
       </figure>
     </div>
     <section class="case-section">
-      <h2>Indoor Robot Navigation</h2>
-      <h3>Motion control and obstacle sensing</h3>
+      <h2>Motion control and obstacle sensing</h2>
       <p>I used an RTOS on the ESP32 to run feedback-based navigation and wireless manual control. Ultrasonic and infrared sensors supported obstacle avoidance, while an external OptiTrack system published position data through a Node.js server over UDP.</p>
-      <h3>Motion-capture test</h3>
+    </section>
+    <section class="case-section">
+      <h2>Motion-capture test</h2>
       <p>The test clip shows the robot moving in the tracked lab space. I also built a dashboard to view position, paths, and waypoints while testing.</p>
       <div class="evidence-grid">
         <figure class="case-figure">
@@ -65,7 +66,9 @@
         <li><a class="text-link" href="https://youtu.be/Cs3NmwAqJ9Y">Presentation</a></li>
         <li><a class="text-link" href="https://youtu.be/xad7kY3G9LY">Demo</a></li>
       </ul>
-      <h3>Navigation dashboard</h3>
+    </section>
+    <section class="case-section">
+      <h2>Navigation dashboard</h2>
       <p>I connected a Streamlit view to live robot data to show paths and waypoints during testing.</p>
       <div class="evidence-grid">
         <figure class="case-figure">
@@ -75,128 +78,12 @@
       </div>
     </section>
     <section class="case-section">
-      <h2>E-Voting System with Distributed Systems</h2>
-      <p>This project explored distributed system behavior through an electronic voting system that used NFC-enabled fobs and IR communication for vote transmission. The design emphasized resilience by handling coordinator failure and preserving system continuity.</p>
-      <ul>
-        <li>Designed an electronic voting system using NFC-enabled fob devices and IR communication.</li>
-        <li>Implemented the Bully algorithm for coordinator election.</li>
-        <li>Developed a Node.js server on Raspberry Pi for vote logging, tabulation, and web visualization.</li>
-      </ul>
-      <details>
-        <summary>Skills and tools</summary>
-        <ul>
-          <li>Distributed systems concepts such as leader election and resilience.</li>
-          <li>Embedded-to-server communication design.</li>
-          <li>Building visualization tools for networked systems.</li>
-        </ul>
-      </details>
+      <h2>Other coursework projects</h2>
       <ul class="case-links">
-        <li><a class="text-link" href="https://youtu.be/MBqvb3oTLFw">Presentation</a></li>
-        <li><a class="text-link" href="https://youtube.com/shorts/WIq_jFthad4">Demo</a></li>
+        <li><a class="text-link" href="../distributed_e_voting/">Distributed E-Voting System</a></li>
+        <li><a class="text-link" href="../fitcat_smart_cat_collar/">FitCat &amp; Smart Cat Collar</a></li>
+        <li><a class="text-link" href="../smart_pill/">Smart Pill</a></li>
       </ul>
-      <div class="evidence-grid">
-        <figure class="case-figure">
-          <img src="evoting_testing.png" alt="e-voting system testing" loading="lazy" decoding="async" />
-          <figcaption>E-voting system testing.</figcaption>
-        </figure>
-        <figure class="case-figure">
-          <img src="evoting_dashboard.png" alt="e-voting dashboard" loading="lazy" decoding="async" />
-          <figcaption>E-voting dashboard and visualization.</figcaption>
-        </figure>
-      </div>
-    </section>
-    <section class="case-section">
-      <h2>FitCat</h2>
-      <p>FitCat was a networked activity tracking and leaderboard system designed around multiple ESP32 cat trackers communicating with a central server. The project combined IoT devices, a Raspberry Pi web portal, live charts, and status feedback to create a playful but technically rich distributed system.</p>
-      <ul>
-        <li>Designed a distributed system of multiple ESP32 cat trackers transmitting data over Wi-Fi to a central server.</li>
-        <li>Developed a Node.js web portal on Raspberry Pi with live-updating leaderboards, Canvas.js charts, and tracker status updates.</li>
-        <li>Configured a webcam feed in the portal and set up static IPs, port forwarding, and DDNS for reliable networking.</li>
-      </ul>
-      <details>
-        <summary>Skills and tools</summary>
-        <ul>
-          <li>IoT networking across local and remote environments.</li>
-          <li>Node.js web dashboards for embedded systems.</li>
-          <li>Practical deployment issues like static IPs, DDNS, and port forwarding.</li>
-        </ul>
-      </details>
-      <ul class="case-links">
-        <li><a class="text-link" href="https://youtu.be/zyfhC39LG-A">Presentation</a></li>
-        <li><a class="text-link" href="https://youtu.be/eBeoJkPhDso">Demo</a></li>
-      </ul>
-      <div class="evidence-grid">
-        <figure class="case-figure">
-          <img src="fitcat.png" alt="FitCat tracker system" loading="lazy" decoding="async" />
-          <figcaption>FitCat tracker setup.</figcaption>
-        </figure>
-        <figure class="case-figure">
-          <img src="fitcat_dashboard.JPG" alt="FitCat dashboard" loading="lazy" decoding="async" />
-          <figcaption>FitCat leaderboard and dashboard.</figcaption>
-        </figure>
-      </div>
-    </section>
-    <section class="case-section">
-      <h2>Smart Cat Collar</h2>
-      <p>Smart Cat Collar was a wearable biometrics tracking project built with an accelerometer and ESP32. The goal was to classify cat activity in real time, show useful information directly on the device, and stream data for visualization.</p>
-      <ul>
-        <li>Designed the wearable device to classify cat activity states and durations while displaying the cat's name, current activity, and elapsed time.</li>
-        <li>Programmed real-time serial data transmission for time, temperature, and activity visualization in Canvas.js charts.</li>
-        <li>Integrated I2C sensor communication, button-triggered displays, and buzzer functionality.</li>
-      </ul>
-      <details>
-        <summary>Skills and tools</summary>
-        <ul>
-          <li>Wearable embedded system design.</li>
-          <li>Activity classification from sensor data.</li>
-          <li>Serial data pipelines between ESP32 hardware and visualization tools.</li>
-        </ul>
-      </details>
-      <ul class="case-links">
-        <li><a class="text-link" href="https://youtu.be/bergQ_htIso">Presentation</a></li>
-        <li><a class="text-link" href="https://youtu.be/2b3N2CbFZuE">Demo</a></li>
-      </ul>
-      <div class="evidence-grid">
-        <figure class="case-figure">
-          <img src="smart_cat_collar.png" alt="smart cat collar device" loading="lazy" decoding="async" />
-          <figcaption>Smart Cat Collar device.</figcaption>
-        </figure>
-        <figure class="case-figure">
-          <img src="smart_cat_collar_dashboard.png" alt="smart cat collar dashboard" loading="lazy" decoding="async" />
-          <figcaption>Smart Cat Collar dashboard.</figcaption>
-        </figure>
-      </div>
-    </section>
-    <section class="case-section">
-      <h2>Smart Pill</h2>
-      <p>Smart Pill was an ingestible medical sensor project built around an ESP32-based diagnostic pill concept. The system was designed to measure multiple sensor values, report them periodically, and present the data in engineering units over a serial interface.</p>
-      <ul>
-        <li>Developed an embedded system using ESP32 for a diagnostic pill to read, log, and display sensor data in real time.</li>
-        <li>Implemented periodic two-second cycles to measure and report temperature, light levels, battery voltage, and tilt.</li>
-        <li>Designed the real-time functionality using an RTOS, hardware interfaces, a voltage divider, and I/O interrupts.</li>
-      </ul>
-      <details>
-        <summary>Skills and tools</summary>
-        <ul>
-          <li>RTOS-based embedded firmware design.</li>
-          <li>Sensor interfacing and engineering unit conversion.</li>
-          <li>Real-time diagnostics and serial reporting.</li>
-        </ul>
-      </details>
-      <ul class="case-links">
-        <li><a class="text-link" href="https://www.youtube.com/watch?v=wW85rFG0jRQ">Presentation</a></li>
-        <li><a class="text-link" href="https://www.youtube.com/watch?v=GyBxElQSUrc">Demo</a></li>
-      </ul>
-      <div class="evidence-grid">
-        <figure class="case-figure">
-          <img src="Smart_pill.png" alt="smart pill project" loading="lazy" decoding="async" />
-          <figcaption>Smart Pill project image.</figcaption>
-        </figure>
-        <figure class="case-figure">
-          <img src="group.JPG" alt="smart and connected systems group" loading="lazy" decoding="async" />
-          <figcaption>Team photo from the Smart and Connected Systems course.</figcaption>
-        </figure>
-      </div>
     </section>
   </main>
   <footer class="portfolio-footer">
