@@ -1,111 +1,103 @@
 <!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Custom Embedded Linux on BeagleBone Black | Pree Simphliphan</title>
-    <meta name="description" content="Built a custom Linux distribution for ARMv7 — kernel compilation, BusyBox, QEMU emulation — plus a kernel-level traffic light controller." />
-    <link rel="canonical" href="https://preespp.github.io/all-projects/src/embedded_linux_traffic_light/index.html" />
-    <meta property="og:type" content="article" />
-    <meta property="og:url" content="https://preespp.github.io/all-projects/src/embedded_linux_traffic_light/index.html" />
-    <meta property="og:title" content="Custom Embedded Linux on BeagleBone Black | Pree Simphliphan" />
-    <meta property="og:description" content="Built a custom Linux distribution for ARMv7 — kernel compilation, BusyBox, QEMU emulation — plus a kernel-level traffic light controller." />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-    href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap"
-    rel="stylesheet"
-    />
-    <link rel="stylesheet" href="../../styles.css" />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Embedded Linux Traffic Light | Pree Simphliphan</title>
+  <meta name="description" content="I customized Linux for the BeagleBone Black and collaborated on a kernel-level traffic light controller that ran on the board." />
+  <link rel="canonical" href="https://preespp.github.io/all-projects/src/embedded_linux_traffic_light/" />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://preespp.github.io/all-projects/src/embedded_linux_traffic_light/" />
+  <meta property="og:title" content="Embedded Linux Traffic Light | Pree Simphliphan" />
+  <meta property="og:description" content="I customized Linux for the BeagleBone Black and collaborated on a kernel-level traffic light controller that ran on the board." />
+  <meta property="og:image" content="https://preespp.github.io/all-projects/src/embedded_linux_traffic_light/cover.webp" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="stylesheet" href="../../styles.css" />
+  <link rel="stylesheet" href="../../portfolio.css" />
+  <script src="../../script.js" defer></script>
 </head>
-<body class="light" id="top">
-    <header class="header center">
-        <h3>
-          <a href="https://preespp.github.io" class="link">Pree Simphliphan</a>
-        </h3>
-        <nav class="nav center">
-          <ul class="nav__list center">
-            <li class="nav__list-item">
-              <a class="link link--nav" href="../../index.html">All Projects</a>
-            </li>
-          </ul>
-          <button type="button" aria-label="toggle theme" class="btn btn--icon">
-            <span aria-hidden="true" id="btn-theme" class="icon icon--theme">&#9789;</span>
-          </button>
-          <button type="button" aria-label="toggle navigation" class="btn btn--icon nav__hamburger">
-           <span aria-hidden="true" id="btn-hamburger" class="icon icon--menu">&#9776;</span>
-          </button>
-        </nav>
-      </header>
-    <main>
-          <div class="subpage-back">
-            <a href="../../index.html" class="btn btn--outline">Back to All Projects</a>
-          </div>
-          <div class="about center">
-            <h1 class="center">Embedded Linux Systems Development</h1>
-            <h1 class="center">and Traffic Light Application</h1>
-            <h4 class="about__role center">Embedded Systems Project</h4>
-          </div>
-          <div class="project-detail">
-            <section class="detail-card">
-              <h2>Project Description</h2>
-              <p>This project focused on building a custom embedded Linux environment for the BeagleBone Black while also implementing kernel-level functionality on real hardware. The work covered both system bring-up and low-level programming, from kernel compilation and BusyBox configuration to GPIO control and interrupt-driven behavior.</p>
-              <p>In parallel, I collaborated on a kernel-level traffic light application that ran on actual hardware. The project gave me a much deeper understanding of how operating systems concepts connect to real embedded devices and real-time hardware interaction.</p>
-            </section>
-            <section class="detail-card">
-              <h2>My Responsibilities</h2>
-              <ul class="detail-list">
-                <li>Built a custom Linux distribution for the BeagleBone Black, including Linux kernel compilation, BusyBox configuration, and QEMU emulation.</li>
-                <li>Developed Linux kernel modules for timers, asynchronous notifications, and a <code>/proc</code> interface for userspace monitoring and signaling.</li>
-                <li>Programmed real-time GPIO interaction for LEDs and pushbuttons using interrupt-driven kernelspace design.</li>
-                <li>Collaborated in a two-person team to implement and test a kernel-level traffic light control system on real hardware.</li>
-              </ul>
-            </section>
-            <section class="detail-card">
-              <h2>Skills I Learned</h2>
-              <ul class="detail-list">
-                <li>Embedded Linux bring-up, cross-compilation, and kernel debugging.</li>
-                <li>Kernel module development and low-level device interaction.</li>
-                <li>Interrupt-driven programming and real-time hardware control.</li>
-                <li>Serial communication and embedded toolchain workflows.</li>
-              </ul>
-            </section>
-            <section class="detail-card">
-              <h2>Project Links</h2>
-              <div class="detail-links">
-                <a href="https://github.com/preespp/Embedded-Systems-Lab-HW">
-                  <span class="btn btn--outline">GitHub</span>
-                </a>
-              </div>
-            </section>
-            <section class="detail-card">
-              <h2>Photos</h2>
-              <div class="photo-grid">
-                <figure>
-                  <video height="450" controls>
-                    <source src="TrafficLight.MOV" type="video/mp4">
-                  </video>
-                  <figcaption>Traffic light application running on hardware.</figcaption>
-                </figure>
-                <figure>
-                  <video height="450" controls>
-                    <source src="test_runtime_performance.MOV" type="video/mp4">
-                  </video>
-                  <figcaption>Runtime performance testing.</figcaption>
-                </figure>
-              </div>
-            </section>
-          </div>
-    </main>
-    <footer class="footer">
-    </footer>
-    <div class="scroll-container">
-    <div class="scroll-top">
-        <a aria-label="Scroll up" href="#top">
-        <span aria-hidden="true" class="icon icon--top">&#8593;</span>
-        </a>
+<body class="light portfolio-page" id="top">
+  <a class="portfolio-skip" href="#main">Skip to content</a>
+  <header class="portfolio-header">
+    <div class="portfolio-header-inner">
+      <a class="portfolio-brand" href="https://preespp.github.io/">Pree Simphliphan</a>
+      <nav class="portfolio-nav" aria-label="Main navigation">
+        <a href="../../index.html">All Projects</a>
+        <a href="../../mechanical-design/">CAD</a>
+        <button type="button" class="portfolio-theme" aria-label="toggle theme" aria-pressed="false">
+          <span id="btn-theme" aria-hidden="true">☾</span>
+        </button>
+      </nav>
     </div>
+  </header>
+  <main id="main">
+    <p class="case-back"><a class="text-link" href="../../index.html">Back to All Projects</a></p>
+    <div class="case-lead">
+      <div>
+        <p class="portfolio-label">Embedded systems project</p>
+        <h1>Embedded Linux Traffic Light</h1>
+        <p class="case-summary">I customized Linux for the BeagleBone Black and collaborated on a kernel-level traffic light controller that ran on the board.</p>
+        <dl class="case-meta">
+          <div><dt>Team</dt><dd>Two people</dd></div>
+        </dl>
+      </div>
+      <figure class="case-figure">
+        <img src="cover.webp" alt="Physical traffic-light prototype during a test" />
+        <figcaption>The traffic light prototype running on the BeagleBone Black.</figcaption>
+      </figure>
     </div>
-    <script src="../../script.js"></script>
+    <section class="case-section">
+      <h2>BeagleBone Black bring-up</h2>
+      <p>This project focused on building a custom embedded Linux environment for the BeagleBone Black while also implementing kernel-level functionality on real hardware. The work covered both system bring-up and low-level programming, from kernel compilation and BusyBox configuration to GPIO control and interrupt-driven behavior.</p>
+      <p>In parallel, I collaborated on a kernel-level traffic light application that ran on actual hardware. The project gave me a much deeper understanding of how operating systems concepts connect to real embedded devices and real-time hardware interaction.</p>
+    </section>
+    <section class="case-section">
+      <h2>Kernel modules and GPIO control</h2>
+      <ul>
+        <li>Built a custom Linux distribution for the BeagleBone Black, including Linux kernel compilation, BusyBox configuration, and QEMU emulation.</li>
+        <li>Developed Linux kernel modules for timers, asynchronous notifications, and a <code>/proc</code> interface for userspace monitoring and signaling.</li>
+        <li>Programmed real-time GPIO interaction for LEDs and pushbuttons using interrupt-driven kernelspace design.</li>
+        <li>Collaborated in a two-person team to implement and test a kernel-level traffic light control system on real hardware.</li>
+      </ul>
+      <details>
+        <summary>Skills and tools</summary>
+        <ul>
+          <li>Embedded Linux bring-up, cross-compilation, and kernel debugging.</li>
+          <li>Kernel module development and low-level device interaction.</li>
+          <li>Interrupt-driven programming and real-time hardware control.</li>
+          <li>Serial communication and embedded toolchain workflows.</li>
+        </ul>
+      </details>
+    </section>
+    <section class="case-section">
+      <h2>Hardware tests</h2>
+      <div class="evidence-grid">
+        <figure class="case-figure">
+          <video controls playsinline preload="none" width="1280" height="720" poster="cover.webp" aria-label="Traffic light application running on hardware.">
+            <source src="traffic-light-demo.mp4" type="video/mp4" />
+            <a href="traffic-light-demo.mp4">Download the test video</a>
+          </video>
+          <figcaption>Traffic light application running on hardware.</figcaption>
+        </figure>
+        <figure class="case-figure">
+          <video controls playsinline preload="none" width="1280" height="720" aria-label="Runtime performance testing.">
+            <source src="runtime-test.mp4" type="video/mp4" />
+            <a href="runtime-test.mp4">Download the test video</a>
+          </video>
+          <figcaption>Runtime performance testing.</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="case-section">
+      <h2>Project resources</h2>
+      <ul class="case-links">
+        <li><a class="text-link" href="https://github.com/preespp/Embedded-Systems-Lab-HW">GitHub</a></li>
+      </ul>
+    </section>
+  </main>
+  <footer class="portfolio-footer">
+    <a class="text-link" href="https://preespp.github.io/">Portfolio home</a>
+    <a class="text-link" href="#top">Back to top</a>
+  </footer>
 </body>
 </html>

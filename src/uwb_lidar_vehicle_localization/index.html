@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Indoor Vehicle Localization with UWB and LiDAR | Pree Simphliphan</title>
+  <meta name="description" content="I built C++ and ROS 2 software on an NVIDIA Jetson Nano to combine ultra-wideband positioning with LiDAR-based localization on an indoor vehicle testbed." />
+  <link rel="canonical" href="https://preespp.github.io/all-projects/src/uwb_lidar_vehicle_localization/" />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://preespp.github.io/all-projects/src/uwb_lidar_vehicle_localization/" />
+  <meta property="og:title" content="Indoor Vehicle Localization with UWB and LiDAR | Pree Simphliphan" />
+  <meta property="og:description" content="I built C++ and ROS 2 software on an NVIDIA Jetson Nano to combine ultra-wideband positioning with LiDAR-based localization on an indoor vehicle testbed." />
+  <meta property="og:image" content="https://preespp.github.io/all-projects/src/uwb_lidar_vehicle_localization/cover.webp" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="stylesheet" href="../../styles.css" />
+  <link rel="stylesheet" href="../../portfolio.css" />
+  <script src="../../script.js" defer></script>
+</head>
+<body class="light portfolio-page" id="top">
+  <a class="portfolio-skip" href="#main">Skip to content</a>
+  <header class="portfolio-header">
+    <div class="portfolio-header-inner">
+      <a class="portfolio-brand" href="https://preespp.github.io/">Pree Simphliphan</a>
+      <nav class="portfolio-nav" aria-label="Main navigation">
+        <a href="../../index.html">All Projects</a>
+        <a href="../../mechanical-design/">CAD</a>
+        <button type="button" class="portfolio-theme" aria-label="toggle theme" aria-pressed="false">
+          <span id="btn-theme" aria-hidden="true">☾</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <p class="case-back"><a class="text-link" href="../../index.html">Back to All Projects</a></p>
+    <div class="case-lead">
+      <div>
+        <p class="portfolio-label">Boston University · Multimedia Communication Lab · UROP</p>
+        <h1>Indoor Vehicle Localization with UWB and LiDAR</h1>
+        <p class="case-summary">I built C++ and ROS 2 software on an NVIDIA Jetson Nano to combine ultra-wideband positioning with LiDAR-based localization on an indoor vehicle testbed.</p>
+        <dl class="case-meta">
+          <div><dt>Role</dt><dd>Undergraduate Researcher</dd></div>
+          <div><dt>Dates</dt><dd>Oct 2025–Jan 2026</dd></div>
+        </dl>
+      </div>
+      <figure class="case-figure">
+        <img src="cover.webp" alt="Four-wheel research vehicle with a round LiDAR scanner and onboard computer mounted above the chassis" />
+        <figcaption>The indoor test vehicle with its LiDAR scanner and onboard Jetson Nano.</figcaption>
+      </figure>
+    </div>
+    <section class="case-section">
+      <h2>Research question</h2>
+      <p>How can an indoor vehicle use both ultra-wideband (UWB) and LiDAR to estimate its position? I investigated this question in Professor Thomas Little’s lab using an autonomous vehicle as the testbed. UWB provided a position reference from fixed anchors. LiDAR-based simultaneous localization and mapping (SLAM) estimated the vehicle’s motion from its surroundings.</p>
+    </section>
+    <section class="case-section">
+      <h2>Pose alignment and fusion</h2>
+      <p>I developed C++ and ROS 2 nodes on the Jetson Nano to bring the two position estimates into the same workflow. The pipeline aligned the initial LiDAR SLAM pose to the UWB reference and published a fused position alongside the individual estimates.</p>
+      <div class="evidence-grid">
+        <figure class="case-figure">
+          <img src="fusion-overview.webp" alt="Diagram with separate UWB and LiDAR inputs pointing to a fused position estimate" loading="lazy" decoding="async" />
+          <figcaption>UWB and LiDAR each provide a position estimate to the fusion pipeline.</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="case-section">
+      <h2>Vehicle testbed</h2>
+      <p>I also developed vehicle control software so the system could collect localization data as the platform moved indoors. The testbed provided a common setup for comparing the UWB, LiDAR SLAM, and fused estimates.</p>
+      <div class="evidence-grid">
+        <figure class="case-figure">
+          <img src="vehicle-chassis.webp" alt="Close-up of a four-wheel chassis showing its suspension, steering linkage, and electronics" loading="lazy" decoding="async" />
+          <figcaption>Vehicle chassis showing the steering linkage, suspension, and drive electronics.</figcaption>
+        </figure>
+        <figure class="case-figure">
+          <img src="lab-test-space.webp" alt="Multimedia Communication Lab with electronics benches and open floor space" loading="lazy" decoding="async" />
+          <figcaption>The Multimedia Communication Lab where I worked on the indoor testbed.</figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+  <footer class="portfolio-footer">
+    <a class="text-link" href="https://preespp.github.io/">Portfolio home</a>
+    <a class="text-link" href="#top">Back to top</a>
+  </footer>
+</body>
+</html>

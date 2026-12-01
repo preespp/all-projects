@@ -1,97 +1,55 @@
-const body = document.body
+const body = document.body;
+const themeButton = document.querySelector('button[aria-label="toggle theme"]');
+const themeIcon = document.getElementById('btn-theme');
 
-const btnTheme = document.querySelector('button[aria-label="toggle theme"]')
-const btnThemeIcon = document.getElementById('btn-theme')
-const btnHamburger = document.querySelector('.nav__hamburger')
-const btnHamburgerIcon = document.getElementById('btn-hamburger')
-
-const addThemeClass = (bodyClass, btnClass) => {
-  if (bodyClass) body.classList.add(bodyClass)
-  if (btnClass) btnThemeIcon.dataset.themeIcon = btnClass
-}
-
-const getBodyTheme = localStorage.getItem('portfolio-theme')
-const getBtnTheme = localStorage.getItem('portfolio-btn-theme')
-
-addThemeClass(getBodyTheme, getBtnTheme)
-
-const isDark = () => body.classList.contains('dark')
-
-const syncThemeIcon = () => {
-	btnThemeIcon.textContent = isDark() ? '☀' : '☾'
-}
-
-const setTheme = (bodyClass, btnClass) => {
-	const currentBodyTheme = localStorage.getItem('portfolio-theme')
-
-	if (currentBodyTheme) body.classList.remove(currentBodyTheme)
-
-  addThemeClass(bodyClass, btnClass)
-	syncThemeIcon()
-
-	localStorage.setItem('portfolio-theme', bodyClass)
-	localStorage.setItem('portfolio-btn-theme', btnClass)
-}
-
-const toggleTheme = () =>
-	isDark() ? setTheme('light', 'fa-moon') : setTheme('dark', 'fa-sun')
-
-syncThemeIcon()
-btnTheme.addEventListener('click', toggleTheme)
-
-const displayList = () => {
-	const navUl = document.querySelector('.nav__list')
-
-	if (btnHamburger.dataset.open === 'true') {
-		btnHamburger.dataset.open = 'false'
-		btnHamburgerIcon.textContent = '\u2630'
-		btnHamburger.setAttribute('aria-label', 'toggle navigation')
-		navUl.classList.remove('display-nav-list')
-	} else {
-		btnHamburger.dataset.open = 'true'
-		btnHamburgerIcon.textContent = '\u2715'
-		btnHamburger.setAttribute('aria-label', 'toggle navigation')
-		navUl.classList.add('display-nav-list')
-	}
-}
-
-btnHamburger.addEventListener('click', displayList)
-
-const scrollUp = () => {
-	const btnScrollTop = document.querySelector('.scroll-top')
-
-	if (
-		body.scrollTop > 500 ||
-		document.documentElement.scrollTop > 500
-	) {
-		btnScrollTop.style.display = 'block'
-	} else {
-		btnScrollTop.style.display = 'none'
-	}
-}
-
-document.addEventListener('scroll', scrollUp)
-
-const stackedStates = {};
-
-function slideProjects(sliderId, direction) {
-	const slider = document.getElementById(sliderId);
-	const cards = slider.querySelectorAll('.card');
-	const total = cards.length;
-  
-	if (!slider || total === 0) return;
-  
-	if (!(sliderId in stackedStates)) stackedStates[sliderId] = 0;
-  
-	let current = stackedStates[sliderId];
-	current = (current + direction + total) % total;
-	stackedStates[sliderId] = current;
-  
-	cards.forEach((card, idx) => {
-	  card.classList.remove('active');
-	  if (idx === current) card.classList.add('active');
-	});
-  
-	cards[current].scrollIntoView({ behavior: 'smooth', inline: 'center' });
+function setTheme(theme) {
+  const isDark = theme === 'dark';
+  body.classList.toggle('dark', isDark);
+  body.classList.toggle('light', !isDark);
+  if (themeButton && themeIcon) {
+    themeIcon.textContent = isDark ? '☀' : '☾';
+    themeButton.setAttribute('aria-pressed', String(isDark));
   }
-  
+}
+
+function readTheme() {
+  try {
+    return localStorage.getItem('portfolio-theme');
+  } catch {
+    return null;
+  }
+}
+
+setTheme(readTheme());
+
+themeButton?.addEventListener('click', () => {
+  const theme = body.classList.contains('dark') ? 'light' : 'dark';
+  setTheme(theme);
+  try {
+    localStorage.setItem('portfolio-theme', theme);
+  } catch {
+    // Theme changes still apply for this page.
+  }
+});
+
+const navButton = document.querySelector('.nav__hamburger');
+const navIcon = document.getElementById('btn-hamburger');
+const navList = document.querySelector('.nav__list');
+
+if (navButton && navIcon && navList) {
+  navButton.setAttribute('aria-expanded', 'false');
+  navButton.addEventListener('click', () => {
+    const isOpen = navList.classList.toggle('display-nav-list');
+    navButton.setAttribute('aria-expanded', String(isOpen));
+    navIcon.textContent = isOpen ? '✕' : '☰';
+  });
+}
+
+const scrollButton = document.querySelector('.scroll-top');
+if (scrollButton) {
+  const updateScrollButton = () => {
+    scrollButton.style.display = window.scrollY > 500 ? 'block' : 'none';
+  };
+  updateScrollButton();
+  document.addEventListener('scroll', updateScrollButton, { passive: true });
+}

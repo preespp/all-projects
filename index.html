@@ -1,695 +1,525 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>All Projects | Pree Simphliphan — Robotics &amp; Embedded Systems</title>
-    <meta name="description" content="Robotics, embedded systems, and AI projects by Pree Simphliphan — autonomous robots, robot learning, control systems, firmware, FPGA, and full-stack systems from Boston University and beyond." />
-    <link rel="canonical" href="https://preespp.github.io/all-projects/" />
-    <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://preespp.github.io/all-projects/" />
-    <meta property="og:title" content="All Projects | Pree Simphliphan — Robotics &amp; Embedded Systems" />
-    <meta property="og:description" content="Robotics, embedded systems, and AI projects by Pree Simphliphan — autonomous robots, robot learning, control systems, firmware, FPGA, and full-stack systems." />
-    <meta property="og:image" content="https://preespp.github.io/all-projects/src/gofr/gofr.png" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="styles.css" />
-  </head>
-  <body class="light" id="top">
-    <header class="header center">
-      <h3>
-        <a href="https://preespp.github.io" class="link">Pree Simphliphan</a>
-      </h3>
-
-      <nav class="nav center">
-        <ul class="nav__list center">
-          <li class="nav__list-item">
-            <a class="link link--nav" href="index.html">All Projects</a>
-          </li>
-        </ul>
-
-        <button type="button" aria-label="toggle theme" class="btn btn--icon">
-          <span aria-hidden="true" id="btn-theme" class="icon icon--theme">&#9789;</span>
-        </button>
-
-        <button type="button" aria-label="toggle navigation" class="btn btn--icon nav__hamburger">
-         <span aria-hidden="true" id="btn-hamburger" class="icon icon--menu">&#9776;</span>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>All Projects | Pree Simphliphan</title>
+  <meta name="description" content="Selected robotics, controls, mechanical design, and embedded systems projects by Pree Simphliphan." />
+  <link rel="canonical" href="https://preespp.github.io/all-projects/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://preespp.github.io/all-projects/" />
+  <meta property="og:title" content="All Projects | Pree Simphliphan" />
+  <meta property="og:description" content="Selected robotics, controls, mechanical design, and embedded systems projects by Pree Simphliphan." />
+  <meta property="og:image" content="https://preespp.github.io/all-projects/src/gofr/cover.webp" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="portfolio.css" />
+  <script src="script.js" defer></script>
+  <script src="project-directory.js" defer></script>
+</head>
+<body class="light portfolio-page" id="top">
+  <a class="portfolio-skip" href="#main">Skip to content</a>
+  <header class="portfolio-header">
+    <div class="portfolio-header-inner">
+      <a class="portfolio-brand" href="https://preespp.github.io/">Pree Simphliphan</a>
+      <nav class="portfolio-nav" aria-label="Main navigation">
+        <a href="index.html" aria-current="page">All Projects</a>
+        <a href="mechanical-design/">CAD</a>
+        <button type="button" class="portfolio-theme" aria-label="toggle theme" aria-pressed="false">
+          <span id="btn-theme" aria-hidden="true">☾</span>
         </button>
       </nav>
-    </header>
-
-    <main>
-      <section class="section projects">
-        <h2 class="section__title">Highlighted Projects</h2>
-        <div class="stacked-slider-wrapper">
-          <button class="slider-btn left" onclick="slideProjects('slider0', -1)">&#10094;</button>
-
-          <div class="stacked-slider" id="slider0">
-            <div class="card" style="background-image: url('src/')">
-              <div class="card-content">
-                <h3>SICK $10K Challenge 2025-26 Finalist: GOFR Grocery Operational Fulfillment Robot</h3>
-                <p class="project__description">
-                  An autonomous grocery-assistance robot that combines AI, perception, and robotic manipulation to support store restocking and customer shopping.
-                  Student-proposed senior design project and SICK $10K Challenge 2025-26 finalist.
-                  Accepted to the Capstone Design Conference 2026 in College Station, Texas (June 2026).
-                </p>
-                <ul class="project__stack">
-                  <li class="project__stack-item">ROS2</li>
-                  <li class="project__stack-item">AI</li>
-                  <li class="project__stack-item">Robotics</li>
-                  <li class="project__stack-item">Embedded Systems</li>
-                  <li class="project__stack-item">Full-Stack</li>
-                  <li class="project__stack-item">Project Management</li>
-                  <li class="project__stack-item">Entrepreneurship</li>
-                </ul>
-                <a
-                  href="src/gofr/index.html"
-                  aria-label="live preview"
-                  class="link link--icon"
-                >
-                  <span aria-hidden="true" class="icon icon--badge">Read More</span>
-                </a>
-              </div>
-            </div>
-            <div class="card" style="background-image: url('src/')">
-              <div class="card-content">
-                <h3>NCRC 2026 at Harvard University: Open Source Robotic Manipulation System</h3>
-                <p class="project__description">
-                  An open-source, low-cost robotic manipulation system integrating real-time object detection (YOLOv8) with multi-camera visual input,
-                  Vision-Language-Action policies, and LeRobot-controlled 6-DOF arms from Hugging Face. Presented at the National Collegiate Research Conference (NCRC) 2026, Harvard University.
-                </p>
-                <ul class="project__stack">
-                  <li class="project__stack-item">Robot Learning</li>
-                  <li class="project__stack-item">Computer Vision</li>
-                  <li class="project__stack-item">Python</li>
-                  <li class="project__stack-item">Robotics</li>
-                  <li class="project__stack-item">Embedded Systems</li>
-                </ul>
-                <a
-                  href="src/open_source_robotic_manipulation_system/index.html"
-                  aria-label="live preview"
-                  class="link link--icon"
-                >
-                  <span aria-hidden="true" class="icon icon--badge">Read More</span>
-                </a>
-              </div>
-            </div>
-            <div class="card" style="background-image: url('src/')">
-              <div class="card-content">
-                <h3>MakeMIT x Harvard 2026: ALICE AI Life Improvement & Care Expert</h3>
-                <p class="project__description">
-                  A local-first AI smart pill dispenser that helps people manage multiple medications safely at home — built in one hackathon weekend. ALICE combines face recognition,
-                  guided dispensing, and contextual health support in a private, practical home-care device.
-                </p>
-                <ul class="project__stack">
-                  <li class="project__stack-item">AI</li>
-                  <li class="project__stack-item">Backend API</li>
-                  <li class="project__stack-item">ESP32</li>
-                  <li class="project__stack-item">Gemini API</li>
-                  <li class="project__stack-item">Embedded Systems</li>
-                </ul>
-                <a
-                  href="src/alice/index.html"
-                  aria-label="live preview"
-                  class="link link--icon"
-                >
-                  <span aria-hidden="true" class="icon icon--badge">Read More</span>
-                </a>
-              </div>
-            </div>
-            <div class="card" style="background-image: url('src/')">
-              <div class="card-content">
-                <h3>University Rover Challenge 2024-25: Mars Rover</h3>
-                <p class="project__description">
-                  Under the BU Mars Rover Club, we built a rover powered by an NVIDIA Jetson AGX Orin for the University Rover Challenge in Utah. I worked across the Electrical, Robotics, and Software subteams,
-                  serving as Electrical Deputy Lead in Fall 2024 and interim Electrical Lead in Spring 2025.
-                </p>
-                <ul class="project__stack">
-                  <li class="project__stack-item">ROS2</li>
-                  <li class="project__stack-item">Electrical</li>
-                  <li class="project__stack-item">Embedded Systems</li>
-                  <li class="project__stack-item">Robotics</li>
-                  <li class="project__stack-item">Python</li>
-                </ul>
-                <a
-                  href="src/bumrc/index.html"
-                  aria-label="live preview"
-                  class="link link--icon"
-                >
-                  <span aria-hidden="true" class="icon icon--badge">Read More</span>
-                </a>
-              </div>
-            </div>
-          </div>
-
-          <button class="slider-btn right" onclick="slideProjects('slider0', 1)">&#10095;</button>
-        </div>
-      </section>
-
-      <section class="section projects">
-        <h2 class="section__title">Outside Class Projects</h2>
-        <div class="stacked-slider-wrapper">
-          <button class="slider-btn left" onclick="slideProjects('slider1', -1)">&#10094;</button>
-      
-          <div class="stacked-slider" id="slider1">
-            <div class="card" style="background-image: url('src/')">
-              <div class="card-content">
-                <h3>BU Robotics Hackathon 2025: Coin Collector Robot (1st place)</h3>
-                <p class="project__description">
-                  As a team of four, we won 1st place at the BU Robotics Hackathon 2025. We developed a magnetic delivery mechanism that collected
-                  and transported magnetic coins to the bin — scoring the most points in a single sweep of the arena.
-                </p>
-                <ul class="project__stack">
-                  <li class="project__stack-item">Robotics</li>
-                  <li class="project__stack-item">CAD</li>
-                  <li class="project__stack-item">Electrical</li>
-                  <li class="project__stack-item">3D printing</li>
-                  <li class="project__stack-item">Assembly</li>
-                </ul>
-                <a
-                  href="src/coin_collector_robot/index.html"
-                  aria-label="live preview"
-                  class="link link--icon"
-                >
-                  <span aria-hidden="true" class="icon icon--badge">Read More</span>
-                </a>
-              </div>
-            </div>
-            <div class="card" style="background-image: url('src/')">
-              <div class="card-content">
-                <h3>AIAA Design/Build/Fly (DBF) 2024-25: Glider & Main Plane</h3>
-                <p class="project__description">
-                  Under BU AIAA, we built a competition aircraft for DBF 2025 in Arizona; I worked on the Electronics & Propulsion team.
-                </p>
-                <ul class="project__stack">
-                  <li class="project__stack-item">KiCAD</li>
-                  <li class="project__stack-item">Electrical</li>
-                </ul>
-                <a
-                  href="src/dbf_glider_main_plane/index.html"
-                  aria-label="live preview"
-                  class="link link--icon"
-                >
-                  <span aria-hidden="true" class="icon icon--badge">Read More</span>
-                </a>
-              </div>
-            </div>
-            <div class="card" style="background-image: url('src/')">
-              <div class="card-content">
-                <h3>BU SILab Catapult Competition 2024</h3>
-                <p class="project__description">
-                  Built a catapult system for the BU SILab Catapult Competition, focusing on mechanical design, rapid prototyping, and iterative testing to improve launch consistency and performance.
-                </p>
-                <ul class="project__stack">
-                  <li class="project__stack-item">Mechanical Design</li>
-                  <li class="project__stack-item">Prototyping</li>
-                  <li class="project__stack-item">Fabrication</li>
-                  <li class="project__stack-item">Testing</li>
-                </ul>
-                <a
-                  href="src/bu_silab_catapult/index.html"
-                  aria-label="live preview"
-                  class="link link--icon"
-                >
-                  <span aria-hidden="true" class="icon icon--badge">Read More</span>
-                </a>
-              </div>
-            </div>
-            <div class="card" style="background-image: url('src/')">
-              <div class="card-content">
-                <h3>Lutron Light Competition 2024: Smart Lamp</h3>
-                <p class="project__description">
-                  Firmware Development for Smart Device that can automatically turn on and adjust its brightness and color based on distance between users and source and room environment based on sensors.
-                  This project was conducted for Lutron Light Competition 2024.
-                </p>
-                <ul class="project__stack">
-                  <li class="project__stack-item">C++</li>
-                  <li class="project__stack-item">CAD</li>
-                  <li class="project__stack-item">Electrical</li>
-                  <li class="project__stack-item">Embedded Systems</li>
-                  <li class="project__stack-item">Sensors</li>
-                </ul>
-                <a
-                  href="src/smart_lamp/index.html"
-                  aria-label="live preview"
-                  class="link link--icon"
-                >
-                  <span aria-hidden="true" class="icon icon--badge">Read More</span>
-                </a>
-              </div>
-            </div>
-            <div class="card" style="background-image: url('src/')">
-              <div class="card-content">
-                <h3>BU Hardware Hackathon 2023: Smart Fan (3rd place)</h3>
-                <p class="project__description">
-                  3rd place at the BU Hardware Hackathon 2023 (team of two): firmware for a medical device that measures the user's heart rate and activates a cooling system to reduce the body's stress.
-                </p>
-                <ul class="project__stack">
-                  <li class="project__stack-item">C++</li>
-                  <li class="project__stack-item">Embedded Systems</li>
-                  <li class="project__stack-item">Electrical</li>
-                  <li class="project__stack-item">Sensors</li>
-                </ul>
-                <a
-                  href="src/smart_fan/index.html"
-                  aria-label="live preview"
-                  class="link link--icon"
-                >
-                  <span aria-hidden="true" class="icon icon--badge">Read More</span>
-                </a>
-              </div>
-            </div>
-            <div class="card" style="background-image: url('src/')">
-              <div class="card-content">
-                <h3>Engineering Portfolio</h3>
-                <p class="project__description">
-                  Portfolio reflects my experience, skills, knowledge and projects in my Engineering degree
-                </p>
-                <ul class="project__stack">
-                  <li class="project__stack-item">React.js</li>
-                  <li class="project__stack-item">Three.js</li>
-                  <li class="project__stack-item">TailwindCSS</li>
-                  <li class="project__stack-item">HTML/CSS</li>
-                  <li class="project__stack-item">JavaScript</li>
-                  <li class="project__stack-item">Git</li>
-                </ul>
-                <a
-                  href="src/engineering_portfolio/index.html"
-                  aria-label="live preview"
-                  class="link link--icon"
-                >
-                  <span aria-hidden="true" class="icon icon--badge">Read More</span>
-                </a>
-              </div>
-            </div>
-          </div>
-      
-          <button class="slider-btn right" onclick="slideProjects('slider1', 1)">&#10095;</button>
-        </div>
-      </section>
-
-      <section class="section projects">
-        <h2 class="section__title">Senior Class Projects</h2>
-        <div class="stacked-slider-wrapper">
-          <button class="slider-btn left" onclick="slideProjects('slider2', -1)">&#10094;</button>
-
-          <div class="stacked-slider" id="slider2">
-            <div class="card" style="background-image: url('src/')">
-              <div class="card-content">
-                <h3>Inverted Pendulum Stability Using Linear Motion</h3>
-                <p class="project__description">
-                  A Python simulation framework for stabilizing an inverted pendulum on a cart: PID stabilization and energy-based swing-up control
-                  over both linearized and nonlinear dynamics, with RK4 integration, real-time animation, and a prototype web interface for interactive tuning.
-                </p>
-                <ul class="project__stack">
-                  <li class="project__stack-item">Control Systems</li>
-                  <li class="project__stack-item">Python</li>
-                  <li class="project__stack-item">PID</li>
-                  <li class="project__stack-item">Simulation</li>
-                  <li class="project__stack-item">NumPy</li>
-                </ul>
-                <a
-                  href="src/inverted_pendulum/index.html"
-                  aria-label="live preview"
-                  class="link link--icon"
-                >
-                  <span aria-hidden="true" class="icon icon--badge">Read More</span>
-                </a>
-              </div>
-            </div>
-            <div class="card" style="background-image: url('src/')">
-              <div class="card-content">
-                <h3>Extending Site Reliability Engineering Fault Mechanisms within ITBench</h3>
-                <p class="project__description">
-                  Open-source research project under IBM engineers mentorship to make AI-agent benchmarking more realistic for site reliability engineering tasks
-                  in Kubernetes microservices environments.
-                </p>
-                <ul class="project__stack">
-                  <li class="project__stack-item">Kubernetes</li>
-                  <li class="project__stack-item">Docker</li>
-                  <li class="project__stack-item">Prometheus</li>
-                  <li class="project__stack-item">Jaeger</li>
-                  <li class="project__stack-item">OpenTelemetry</li>
-                </ul>
-                <a
-                  href="src/itbench/index.html"
-                  aria-label="live preview"
-                  class="link link--icon"
-                >
-                  <span aria-hidden="true" class="icon icon--badge">Read More</span>
-                </a>
-              </div>
-            </div>
-            <div class="card" style="background-image: url('src/')">
-              <div class="card-content">
-                <h3>Pintos Operating Systems Labs</h3>
-                <p class="project__description">
-                  Operating Systems course project sequence built around Pintos, covering kernel threads scheduling, user programs and system calls,
-                  virtual memory with demand paging, and memory-mapped files, with file systems as an optional extension.
-                </p>
-                <ul class="project__stack">
-                  <li class="project__stack-item">C</li>
-                  <li class="project__stack-item">Operating Systems</li>
-                  <li class="project__stack-item">Kernel</li>
-                  <li class="project__stack-item">Threads</li>
-                  <li class="project__stack-item">Virtual Memory</li>
-                  <li class="project__stack-item">System Calls</li>
-                </ul>
-                <a
-                  href="src/pintos_operating_systems/index.html"
-                  aria-label="live preview"
-                  class="link link--icon"
-                >
-                  <span aria-hidden="true" class="icon icon--badge">Read More</span>
-                </a>
-              </div>
-            </div>
-          </div>
-
-          <button class="slider-btn right" onclick="slideProjects('slider2', 1)">&#10095;</button>
-        </div>
-      </section>
-
-      <section class="section projects">
-        <h2 class="section__title">Junior Class Projects</h2>
-        <div class="stacked-slider-wrapper">
-          <button class="slider-btn left" onclick="slideProjects('slider3', -1)">&#10094;</button>
-      
-          <div class="stacked-slider" id="slider3">
-            <div class="card" style="background-image: url('src/')">
-              <div class="card-content">
-                <h3>Embedded Linux Systems Development and traffic light application</h3>
-                <p class="project__description">
-                  A custom Linux distribution for the BeagleBone Black (ARMv7), including compiling the Linux kernel, configuring BusyBox, and emulating using QEMU, 
-                  and kernel-level traffic light control system.
-                </p>
-                <ul class="project__stack">
-                  <li class="project__stack-item">C</li>
-                  <li class="project__stack-item">Embedded Systems</li>
-                  <li class="project__stack-item">Linux</li>
-                  <li class="project__stack-item">Git</li>
-                </ul>
-                <a
-                  href="src/embedded_linux_traffic_light/index.html"
-                  aria-label="live preview"
-                  class="link link--icon"
-                >
-                  <span aria-hidden="true" class="icon icon--badge">Read More</span>
-                </a>
-              </div>
-            </div>
-            <div class="card" style="background-image: url('src/')">
-              <div class="card-content">
-                <h3>2-wheel line follower robot</h3>
-                <p class="project__description">
-                  Built a two-wheel robot on a Libre single-board computer for my robotics class: ROS2 nodes and topics in Python for camera image processing,
-                  a custom dashboard, motor configuration, a kinematics model, and PID tuning — all integrated into a complete line-following robot.
-                </p>
-                <ul class="project__stack">
-                  <li class="project__stack-item">Python</li>
-                  <li class="project__stack-item">ROS2</li>
-                  <li class="project__stack-item">Embedded Systems</li>
-                  <li class="project__stack-item">Ubuntu</li>
-                  <li class="project__stack-item">Camera</li>
-                  <li class="project__stack-item">Motors</li>
-                  <li class="project__stack-item">Assembly</li>
-                </ul>
-                <a
-                  href="src/line_follower_robot/index.html"
-                  aria-label="live preview"
-                  class="link link--icon"
-                >
-                  <span aria-hidden="true" class="icon icon--badge">Read More</span>
-                </a>
-              </div>
-            </div>
-            <div class="card" style="background-image: url('src/')">
-              <div class="card-content">
-                <h3>5 Smart & Connected Systems Projects</h3>
-                <p class="project__description">
-                  Low-Level Firmware Development projects for project-based class: Indoor Robot Navigation System Development, E-Voting System with Distributed Systems, 
-                  Smart Pill Ingestible Medical Sensor Project, Smart Cat Collar Wearable Biometrics Tracking System, and FitCat Networked Activity Tracking & Leaderboard System
-                </p>
-                <ul class="project__stack">
-                  <li class="project__stack-item">C</li>
-                  <li class="project__stack-item">IoT</li>
-                  <li class="project__stack-item">Robotics</li>
-                  <li class="project__stack-item">Embedded Systems</li>
-                  <li class="project__stack-item">Cyber Physical Systems</li>
-                  <li class="project__stack-item">Computer Networking</li>
-                  <li class="project__stack-item">Sensors</li>
-                  <li class="project__stack-item">Git</li>
-                </ul>
-                <a
-                  href="src/smart_connected_systems/index.html"
-                  aria-label="live preview"
-                  class="link link--icon"
-                >
-                  <span aria-hidden="true" class="icon icon--badge">Read More</span>
-                </a>
-              </div>
-            </div>
-            <div class="card" style="background-image: url('src/')">
-              <div class="card-content">
-                <h3>Software Defined Networking</h3>
-                <p class="project__description">
-                  Emulated a TCP/IP network using Mininet and developed an SDN controller in POX to convert a hub into a learning switch, enabling intelligent packet forwarding via OpenFlow
-                </p>
-                <ul class="project__stack">
-                  <li class="project__stack-item">Computer Networking</li>
-                  <li class="project__stack-item">Wireshark</li>
-                  <li class="project__stack-item">tcpdump</li>
-                  <li class="project__stack-item">Linux</li>
-                </ul>
-                <a
-                  href="src/software_defined_networking/index.html"
-                  aria-label="live preview"
-                  class="link link--icon"
-                >
-                  <span aria-hidden="true" class="icon icon--badge">Read More</span>
-                </a>
-              </div>
-            </div>
-          </div>
-
-          <button class="slider-btn right" onclick="slideProjects('slider3', 1)">&#10095;</button>
-        </div>
-      </section>
-
-      <section class="section projects">
-        <h2 class="section__title">Sophomore Class Projects</h2>
-        <div class="stacked-slider-wrapper">
-          <button class="slider-btn left" onclick="slideProjects('slider4', -1)">&#10094;</button>
-      
-          <div class="stacked-slider" id="slider4">
-            <div class="card" style="background-image: url('src/')">
-              <div class="card-content">
-                <h3>Inventory Optimizer: Desktop Application</h3>
-                <p class="project__description">
-                  An inventory management desktop app with demand forecasting, built to help small retail businesses — powered by
-                  Node.js, Electron.js, Python, HTML/CSS, JavaScript, and MongoDB.
-                </p>
-                <ul class="project__stack">
-                  <li class="project__stack-item">Node.js</li>
-                  <li class="project__stack-item">Electron.js</li>
-                  <li class="project__stack-item">Python</li>
-                  <li class="project__stack-item">HTML/CSS</li>
-                  <li class="project__stack-item">JavaScript</li>
-                  <li class="project__stack-item">MongoDB</li>
-                  <li class="project__stack-item">Git</li>
-                </ul>
-                <a
-                  href="src/inventory_optimizer/index.html"
-                  aria-label="live preview"
-                  class="link link--icon"
-                >
-                  <span aria-hidden="true" class="icon icon--badge">Read More</span>
-                </a>
-              </div>
-            </div>
-            <div class="card" style="background-image: url('src/')">
-              <div class="card-content">
-                <h3>Room Occupancy Monitor</h3>
-                <p class="project__description">
-                  A device that monitors the number of people in a room and actuates a mechanical system to prevent more people from entering once occupancy is exceeded —
-                  applying engineering design principles across enclosure design and IoT firmware development.
-                </p>
-                <ul class="project__stack">
-                  <li class="project__stack-item">C++</li>
-                  <li class="project__stack-item">Embedded Systems</li>
-                  <li class="project__stack-item">IoT</li>
-                  <li class="project__stack-item">Electrical</li>
-                  <li class="project__stack-item">Project Management</li>
-                </ul>
-                <a
-                  href="src/room_occupancy_monitor/index.html"
-                  aria-label="live preview"
-                  class="link link--icon"
-                >
-                  <span aria-hidden="true" class="icon icon--badge">Read More</span>
-                </a>
-              </div>
-            </div>
-            <div class="card" style="background-image: url('src/')">
-              <div class="card-content">
-                <h3>MIPS Pipeline Processor Implementation</h3>
-                <p class="project__description">
-                  Designed and implemented single-cycle and 5-stage pipelined MIPS CPUs in Verilog, optimizing ALU operations within the pipeline.
-                </p>
-                <ul class="project__stack">
-                  <li class="project__stack-item">Verilog</li>
-                  <li class="project__stack-item">Assembly Language</li>
-                  <li class="project__stack-item">Digital Logic Design</li>
-                  <li class="project__stack-item">CPU</li>
-                </ul>
-                <a
-                  href="src/mips_pipeline_processor/index.html"
-                  aria-label="live preview"
-                  class="link link--icon"
-                >
-                  <span aria-hidden="true" class="icon icon--badge">Read More</span>
-                </a>
-              </div>
-            </div>
-            <div class="card" style="background-image: url('src/')">
-              <div class="card-content">
-                <h3>Whack-a-Mole on FPGA</h3>
-                <p class="project__description">
-                  Game Development on FPGA firmware development with Verilog HDL, integrating timer and external tools such as VGA, keyboard and mouse on Digital Logic Design concepts
-                </p>
-                <ul class="project__stack">
-                  <li class="project__stack-item">Verilog</li>
-                  <li class="project__stack-item">Digital Logic Design</li>
-                  <li class="project__stack-item">Embedded Systems</li>
-                  <li class="project__stack-item">Git</li>
-                </ul>
-                <a
-                  href="src/whack_mole_fpga/index.html"
-                  aria-label="live preview"
-                  class="link link--icon"
-                >
-                  <span aria-hidden="true" class="icon icon--badge">Read More</span>
-                </a>
-              </div>
-            </div>
-            <div class="card" style="background-image: url('src/')">
-              <div class="card-content">            
-                <h3>Truss Design Optimizer</h3>
-                <p class="project__description">
-                  Designed and fabricated a truss optimized for cost and maximum load capacity, based on MATLAB structural calculations.
-                </p>
-                <ul class="project__stack">
-                  <li class="project__stack-item">MATLAB</li>
-                  <li class="project__stack-item">Fabrication</li>
-                  <li class="project__stack-item">Lab Testing</li>
-                </ul>
-                <a
-                  href="src/truss_design_optimizer/index.html"
-                  aria-label="live preview"
-                  class="link link--icon"
-                >
-                  <span aria-hidden="true" class="icon icon--badge">Read More</span>
-                </a>
-              </div>
-            </div>
-          </div>
-      
-          <button class="slider-btn right" onclick="slideProjects('slider4', 1)">&#10095;</button>
-        </div>
-      </section>     
-      
-      <section class="section projects">
-        <h2 class="section__title">Freshman Class Projects</h2>
-        <div class="stacked-slider-wrapper">
-          <button class="slider-btn left" onclick="slideProjects('slider5', -1)">&#10094;</button>
-      
-          <div class="stacked-slider" id="slider5">
-            <div class="card" style="background-image: url('src/')">
-              <div class="card-content">            
-                <h3>Room Temperature Monitor</h3>
-                <p class="project__description">
-                  A device to monitor room temperature via sensors, displaying values and alerting sounds to user
-                </p>
-                <ul class="project__stack">
-                  <li class="project__stack-item">C++</li>
-                  <li class="project__stack-item">CAD</li>
-                  <li class="project__stack-item">3D printing</li>
-                  <li class="project__stack-item">Electrical</li>
-                  <li class="project__stack-item">Embedded Systems</li>
-                  <li class="project__stack-item">Sensors</li>
-                </ul>
-                <a
-                  href="src/room_temperature_monitor/index.html"
-                  aria-label="live preview"
-                  class="link link--icon"
-                >
-                  <span aria-hidden="true" class="icon icon--badge">Read More</span>
-                </a>
-              </div>
-            </div>
-            <div class="card" style="background-image: url('src/')">
-              <div class="card-content">            
-                <h3>Analysis of the Sustainability of the World's Growing Population</h3>
-                <p class="project__description">
-                  Analyzed crop production and population growth data to assess global sustainability trends.
-                </p>
-                <ul class="project__stack">
-                  <li class="project__stack-item">MATLAB</li>
-                  <li class="project__stack-item">Machine Learning</li>
-                  <li class="project__stack-item">Data Analysis</li>
-                </ul>
-                <a
-                  href="src/world_population_sustainability/index.html"
-                  aria-label="live preview"
-                  class="link link--icon"
-                >
-                  <span aria-hidden="true" class="icon icon--badge">Read More</span>
-                </a>
-              </div>
-            </div>
-            <div class="card" style="background-image: url('src/')">
-              <div class="card-content">            
-                <h3>ConnectFour Game</h3>
-                <p class="project__description">
-                  Connect Four in Python, in GUI (Pygame) and terminal versions — the first program I ever wrote.
-                </p>
-                <ul class="project__stack">
-                  <li class="project__stack-item">Python</li>
-                  <li class="project__stack-item">Pygame</li>
-                </ul>
-                <a
-                  href="src/connectfour_game/index.html"
-                  aria-label="live preview"
-                  class="link link--icon"
-                >
-                  <span aria-hidden="true" class="icon icon--badge">Read More</span>
-                </a>
-              </div>
-            </div>
-          </div>
-      
-          <button class="slider-btn right" onclick="slideProjects('slider5', 1)">&#10095;</button>
-        </div>
-      </section>
-
-    </main>
-
-    <footer class="footer">
-    </footer>
-
-    <div class="scroll-container">
-      <div class="scroll-top">
-        <a aria-label="Scroll up" href="#top">
-          <span aria-hidden="true" class="icon icon--top">&#8593;</span>
-        </a>
-      </div>
     </div>
-
-    <script src="./script.js"></script>
-  </body>
+  </header>
+  <main id="main">
+    <section class="page-intro directory-intro">
+      <h1>All Projects</h1>
+      <div class="project-filters" role="group" aria-label="Filter by project type" hidden>
+        <button type="button" data-project-filter="all" aria-pressed="true">All types</button>
+        <button type="button" data-project-filter="robotics" aria-pressed="false">Robotics</button>
+        <button type="button" data-project-filter="software" aria-pressed="false">Software &amp; Computing</button>
+        <button type="button" data-project-filter="smart-device" aria-pressed="false">Smart Device</button>
+        <button type="button" data-project-filter="mechanical" aria-pressed="false">Mechanical &amp; Product Design</button>
+      </div>
+    </section>
+    <section class="directory-section" id="featured" aria-labelledby="featured-title">
+      <div class="directory-heading">
+        <h2 id="featured-title">Featured Projects</h2>
+        <p class="directory-count" id="project-count" role="status">30 projects</p>
+      </div>
+      <ul class="featured-grid" id="featured-projects" aria-labelledby="featured-title">
+        <li class="project-entry" data-project-types="robotics">
+          <a href="src/spot_methane_mapping/" aria-labelledby="project-spot_methane_mapping">
+            <img class="project-visual" src="src/spot_methane_mapping/cover.webp" alt="Boston Dynamics Spot with an RTK GNSS receiver mounted on top" fetchpriority="high" decoding="async" />
+            <div class="project-body">
+              <div class="project-heading">
+                <p class="portfolio-label">Robotics</p>
+                <h3 id="project-spot_methane_mapping">Autonomous Methane Mapping with Boston Dynamics Spot</h3>
+              </div>
+              <div class="project-details">
+                <p>In-progress UC Berkeley capstone integrating Spot SDK waypoint navigation, RTK GPS, and a mission-planning interface for methane surveys.</p>
+                <ul class="project-tags" aria-label="Skills"><li>Spot SDK</li><li>RTK GPS</li><li>Waypoint navigation</li><li>Field testing</li></ul>
+              </div>
+            </div>
+          </a>
+        </li>
+        <li class="project-entry" data-project-types="robotics">
+          <a href="src/gofr/" aria-labelledby="project-gofr">
+            <img class="project-visual" src="src/gofr/cover.webp" alt="GOFR with its mobile base and robotic arm" fetchpriority="high" decoding="async" />
+            <div class="project-body">
+              <div class="project-heading">
+                <p class="portfolio-label">Robotics</p>
+                <h3 id="project-gofr">GOFR · Autonomous Grocery Robot</h3>
+              </div>
+              <div class="project-details">
+                <p>I led sensing and manipulation integration and calibrated the ViperX 300S arm. SICK $10K Challenge finalist.</p>
+                <ul class="project-tags" aria-label="Skills"><li>ROS 2</li><li>MoveIt 2</li><li>Behavior trees</li><li>Sensor integration</li></ul>
+              </div>
+            </div>
+          </a>
+        </li>
+        <li class="project-entry" data-project-types="robotics">
+          <a href="src/open_source_robotic_manipulation_system/" aria-labelledby="project-open_source_robotic_manipulation_system">
+            <img class="project-visual" src="src/open_source_robotic_manipulation_system/cover.webp" alt="Two LeRobot arms on a workbench" loading="lazy" decoding="async" />
+            <div class="project-body">
+              <div class="project-heading">
+                <p class="portfolio-label">Robotics</p>
+                <h3 id="project-open_source_robotic_manipulation_system">Open-Source Robot Manipulation</h3>
+              </div>
+              <div class="project-details">
+                <p>I built the multi-camera arm setup and trained policies. Vision-augmented Diffusion Policy reached 50% pick-and-place success in Isaac Sim.</p>
+                <ul class="project-tags" aria-label="Skills"><li>LeRobot</li><li>Computer vision</li><li>Diffusion Policy</li><li>3D printing</li></ul>
+              </div>
+            </div>
+          </a>
+        </li>
+        <li class="project-entry" data-project-types="robotics mechanical">
+          <a href="src/bumrc/" aria-labelledby="project-bumrc">
+            <img class="project-visual project-image-contain" src="src/bumrc/assembled-rover.webp" alt="Assembled BU Mars Rover with its arm mounted above the wheeled chassis" loading="lazy" decoding="async" />
+            <div class="project-body">
+              <div class="project-heading">
+                <p class="portfolio-label">Robotics · Mechanical &amp; Product Design</p>
+                <h3 id="project-bumrc">BU Mars Rover · Arm &amp; Power Integration</h3>
+              </div>
+              <div class="project-details">
+                <p>I prototyped arm components and led electrical integration, from power distribution to harness wiring and load tests.</p>
+                <ul class="project-tags" aria-label="Skills"><li>CAD</li><li>End-effector design</li><li>Power distribution</li><li>Bench testing</li></ul>
+              </div>
+            </div>
+          </a>
+        </li>
+        <li class="project-entry" data-project-types="robotics">
+          <a href="src/line_follower_robot/" aria-labelledby="project-line_follower_robot">
+            <img class="project-visual" src="src/line_follower_robot/cover.webp" alt="Line-following robot on its taped track" loading="lazy" decoding="async" />
+            <div class="project-body">
+              <div class="project-heading">
+                <p class="portfolio-label">Robotics</p>
+                <h3 id="project-line_follower_robot">Line-Follower Robot</h3>
+              </div>
+              <div class="project-details">
+                <p>I integrated camera and encoder feedback and tuned a PID controller on a physical two-wheel robot.</p>
+                <ul class="project-tags" aria-label="Skills"><li>ROS 2</li><li>PID control</li><li>Encoders</li><li>Camera perception</li></ul>
+              </div>
+            </div>
+          </a>
+        </li>
+        <li class="project-entry" data-project-types="robotics mechanical">
+          <a href="src/coin_collector_robot/" aria-labelledby="project-coin_collector_robot">
+            <img class="project-visual" src="src/coin_collector_robot/cover.webp" alt="Magnetic coin-collection robot on a workbench" loading="lazy" decoding="async" />
+            <div class="project-body">
+              <div class="project-heading">
+                <p class="portfolio-label">Robotics · Mechanical &amp; Product Design</p>
+                <h3 id="project-coin_collector_robot">Coin Collector Robot</h3>
+              </div>
+              <div class="project-details">
+                <p>I designed and printed parts for a robot that collected 20 coins in under two minutes. First place at the BU Robotics Hackathon.</p>
+                <ul class="project-tags" aria-label="Skills"><li>Mechanism design</li><li>3D printing</li><li>Rapid prototyping</li></ul>
+              </div>
+            </div>
+          </a>
+        </li>
+      </ul>
+    </section>
+    <section class="directory-section" id="archive" aria-labelledby="archive-title">
+      <h2 id="archive-title">More Projects</h2>
+      <ul class="archive-list" id="more-projects" aria-labelledby="archive-title">
+        <li class="project-entry" data-project-types="smart-device mechanical">
+          <a href="src/smart_lamp/" aria-labelledby="project-smart_lamp">
+            <img class="project-visual" src="src/smart_lamp/cover.webp" alt="Smart Lamp enclosure illuminated on a workbench" loading="lazy" decoding="async" />
+            <div class="project-body">
+              <div class="project-heading">
+                <p class="portfolio-label">Smart Device · Mechanical &amp; Product Design</p>
+                <h3 id="project-smart_lamp">Smart Lamp</h3>
+              </div>
+              <div class="project-details">
+                <p>I built a responsive lighting prototype with a 3D-printed and laser-cut enclosure.</p>
+                <ul class="project-tags" aria-label="Skills"><li>Onshape</li><li>Laser cutting</li><li>3D printing</li><li>Sensor integration</li></ul>
+              </div>
+            </div>
+          </a>
+        </li>
+        <li class="project-entry" data-project-types="robotics">
+          <a href="src/uwb_lidar_vehicle_localization/" aria-labelledby="project-uwb_lidar_vehicle_localization">
+            <img class="project-visual" src="src/uwb_lidar_vehicle_localization/cover.webp" alt="Indoor research vehicle with a top-mounted LiDAR scanner and onboard computer" loading="lazy" decoding="async" />
+            <div class="project-body">
+              <div class="project-heading">
+                <p class="portfolio-label">Robotics</p>
+                <h3 id="project-uwb_lidar_vehicle_localization">Indoor Vehicle Localization with UWB and LiDAR</h3>
+              </div>
+              <div class="project-details">
+                <p>BU Multimedia Communication Lab research using a Jetson-based vehicle testbed to combine ultra-wideband and LiDAR position estimates.</p>
+                <ul class="project-tags" aria-label="Skills"><li>Sensor fusion</li><li>UWB</li><li>LiDAR SLAM</li><li>ROS 2</li><li>Jetson Nano</li></ul>
+              </div>
+            </div>
+          </a>
+        </li>
+        <li class="project-entry" data-project-types="robotics">
+          <a href="src/connected_vehicle_coordination/" aria-labelledby="project-connected_vehicle_coordination">
+            <img class="project-visual" src="src/connected_vehicle_coordination/cover.webp" alt="Small research vehicle on an indoor test track" loading="lazy" decoding="async" />
+            <div class="project-body">
+              <div class="project-heading">
+                <p class="portfolio-label">Robotics</p>
+                <h3 id="project-connected_vehicle_coordination">Connected Autonomous Vehicle Coordination</h3>
+              </div>
+              <div class="project-details">
+                <p>BU research on intersection and merge coordination, tested with CARLA hardware-in-the-loop experiments and OptiTrack on physical vehicles.</p>
+                <ul class="project-tags" aria-label="Skills"><li>ROS</li><li>CARLA</li><li>OptiTrack</li><li>Hardware-in-the-loop</li></ul>
+              </div>
+            </div>
+          </a>
+        </li>
+        <li class="project-entry" data-project-types="robotics">
+          <a href="src/autonomous_robot_arm_control/" aria-labelledby="project-autonomous_robot_arm_control">
+            <img class="project-visual" src="src/autonomous_robot_arm_control/cover.webp" alt="Red research robot arm and gripper" loading="lazy" decoding="async" />
+            <div class="project-body">
+              <div class="project-heading">
+                <p class="portfolio-label">Robotics</p>
+                <h3 id="project-autonomous_robot_arm_control">Autonomous Robot Arm Control</h3>
+              </div>
+              <div class="project-details">
+                <p>Python and ROS Noetic arm control and hardware gripper troubleshooting for BU manipulation experiments.</p>
+                <ul class="project-tags" aria-label="Skills"><li>Python</li><li>ROS Noetic</li><li>Arm control</li><li>Hardware debugging</li></ul>
+              </div>
+            </div>
+          </a>
+        </li>
+        <li class="project-entry" data-project-types="mechanical">
+          <a href="src/commercial_chiller_thermodynamics/" aria-labelledby="project-commercial_chiller_thermodynamics">
+            <img class="project-visual" src="src/commercial_chiller_thermodynamics/cover.webp" alt="Trane CGAM-26 chiller inspected for the thermodynamics lab" loading="lazy" decoding="async" />
+            <div class="project-body">
+              <div class="project-heading">
+                <p class="portfolio-label">Mechanical &amp; Product Design</p>
+                <h3 id="project-commercial_chiller_thermodynamics">Commercial Chiller Thermodynamic Analysis</h3>
+              </div>
+              <div class="project-details">
+                <p>Modeled how the Trane CGAM-26 chiller’s heat-exchanger approach temperature affects COP and cooling capacity.</p>
+                <ul class="project-tags" aria-label="Skills"><li>Thermodynamics</li><li>HVAC</li><li>Heat transfer</li><li>Energy balances</li></ul>
+              </div>
+            </div>
+          </a>
+        </li>
+        <li class="project-entry" data-project-types="robotics">
+          <a href="src/inverted_pendulum/" aria-labelledby="project-inverted_pendulum">
+            <img class="project-visual project-image-contain" src="src/inverted_pendulum/Python_sim.png" alt="Python simulation of the cart and pendulum" loading="lazy" decoding="async" />
+            <div class="project-body">
+              <div class="project-heading">
+                <p class="portfolio-label">Robotics</p>
+                <h3 id="project-inverted_pendulum">Inverted Pendulum Control</h3>
+              </div>
+              <div class="project-details">
+                <p>Modeled swing-up and PID stabilization and compared controller responses in simulation.</p>
+                <ul class="project-tags" aria-label="Skills"><li>PID control</li><li>Nonlinear dynamics</li><li>Python</li><li>Simulation</li></ul>
+              </div>
+            </div>
+          </a>
+        </li>
+        <li class="project-entry" data-project-types="robotics smart-device">
+          <a href="src/smart_connected_systems/" aria-labelledby="project-smart_connected_systems">
+            <img class="project-visual" src="src/smart_connected_systems/cover.webp" alt="Indoor robot during a motion-capture test" loading="lazy" decoding="async" />
+            <div class="project-body">
+              <div class="project-heading">
+                <p class="portfolio-label">Robotics · Smart Device</p>
+                <h3 id="project-smart_connected_systems">Indoor Robot Navigation &amp; Connected Systems</h3>
+              </div>
+              <div class="project-details">
+                <p>ESP32 navigation, obstacle avoidance, and OptiTrack testing, with additional connected-device builds.</p>
+                <ul class="project-tags" aria-label="Skills"><li>ESP32</li><li>RTOS</li><li>OptiTrack</li><li>Obstacle sensing</li></ul>
+              </div>
+            </div>
+          </a>
+        </li>
+        <li class="project-entry" data-project-types="mechanical">
+          <a href="src/truss_design_optimizer/" aria-labelledby="project-truss_design_optimizer">
+            <img class="project-visual" src="src/truss_design_optimizer/cover.webp" alt="Fabricated truss structure" loading="lazy" decoding="async" />
+            <div class="project-body">
+              <div class="project-heading">
+                <p class="portfolio-label">Mechanical &amp; Product Design</p>
+                <h3 id="project-truss_design_optimizer">Truss Design</h3>
+              </div>
+              <div class="project-details">
+                <p>Compared truss layouts for load and cost, tested member buckling, and fabricated a final structure.</p>
+                <ul class="project-tags" aria-label="Skills"><li>Structural analysis</li><li>MATLAB</li><li>Buckling tests</li><li>Fabrication</li></ul>
+              </div>
+            </div>
+          </a>
+        </li>
+        <li class="project-entry" data-project-types="mechanical">
+          <a href="src/bu_silab_catapult/" aria-labelledby="project-bu_silab_catapult">
+            <img class="project-visual" src="src/bu_silab_catapult/cover.webp" alt="Wood prototype built for the BU SILab competition" loading="lazy" decoding="async" />
+            <div class="project-body">
+              <div class="project-heading">
+                <p class="portfolio-label">Mechanical &amp; Product Design</p>
+                <h3 id="project-bu_silab_catapult">BU SILab Catapult</h3>
+              </div>
+              <div class="project-details">
+                <p>Built and iterated a wood mechanism for a design competition.</p>
+                <ul class="project-tags" aria-label="Skills"><li>Mechanism design</li><li>Woodworking</li><li>Prototype testing</li></ul>
+              </div>
+            </div>
+          </a>
+        </li>
+        <li class="project-entry" data-project-types="mechanical">
+          <a href="src/dbf_glider_main_plane/" aria-labelledby="project-dbf_glider_main_plane">
+            <img class="project-visual" src="src/dbf_glider_main_plane/cover.webp" alt="The competition glider during assembly" loading="lazy" decoding="async" />
+            <div class="project-body">
+              <div class="project-heading">
+                <p class="portfolio-label">Mechanical &amp; Product Design</p>
+                <h3 id="project-dbf_glider_main_plane">Design/Build/Fly Avionics</h3>
+              </div>
+              <div class="project-details">
+                <p>Power budgeting, avionics selection, KiCad schematics, and bench testing.</p>
+                <ul class="project-tags" aria-label="Skills"><li>Avionics</li><li>KiCad</li><li>Power budgeting</li><li>Bench testing</li></ul>
+              </div>
+            </div>
+          </a>
+        </li>
+        <li class="project-entry" data-project-types="smart-device">
+          <a href="src/alice/" aria-labelledby="project-alice">
+            <img class="project-visual" src="src/alice/cover.webp" alt="ALICE pill dispenser prototype during testing" loading="lazy" decoding="async" />
+            <div class="project-body">
+              <div class="project-heading">
+                <p class="portfolio-label">Smart Device</p>
+                <h3 id="project-alice">ALICE · Pill Dispenser Prototype</h3>
+              </div>
+              <div class="project-details">
+                <p>ESP32 and application integration for a weekend hardware prototype.</p>
+                <ul class="project-tags" aria-label="Skills"><li>ESP32</li><li>Device integration</li><li>Application APIs</li><li>Rapid prototyping</li></ul>
+              </div>
+            </div>
+          </a>
+        </li>
+        <li class="project-entry" data-project-types="smart-device">
+          <a href="src/room_occupancy_monitor/" aria-labelledby="project-room_occupancy_monitor">
+            <img class="project-visual" src="src/room_occupancy_monitor/cover.webp" alt="Assembled room occupancy monitor" loading="lazy" decoding="async" />
+            <div class="project-body">
+              <div class="project-heading">
+                <p class="portfolio-label">Smart Device</p>
+                <h3 id="project-room_occupancy_monitor">Room Occupancy Monitor</h3>
+              </div>
+              <div class="project-details">
+                <p>Sensor and actuator integration for a client-directed occupancy prototype.</p>
+                <ul class="project-tags" aria-label="Skills"><li>ESP32</li><li>C++</li><li>UART</li><li>Sensor integration</li></ul>
+              </div>
+            </div>
+          </a>
+        </li>
+        <li class="project-entry" data-project-types="smart-device">
+          <a href="src/smart_fan/" aria-labelledby="project-smart_fan">
+            <img class="project-visual" src="src/smart_fan/cover.webp" alt="Smart Fan hardware prototype" loading="lazy" decoding="async" />
+            <div class="project-body">
+              <div class="project-heading">
+                <p class="portfolio-label">Smart Device</p>
+                <h3 id="project-smart_fan">Smart Fan</h3>
+              </div>
+              <div class="project-details">
+                <p>Biometric sensing, circuitry, and fan actuation. Third place at the BU Hardware Hackathon.</p>
+                <ul class="project-tags" aria-label="Skills"><li>Biometric sensing</li><li>Motor control</li><li>Soldering</li></ul>
+              </div>
+            </div>
+          </a>
+        </li>
+        <li class="project-entry" data-project-types="smart-device">
+          <a href="src/room_temperature_monitor/" aria-labelledby="project-room_temperature_monitor">
+            <img class="project-visual" src="src/room_temperature_monitor/cover.webp" alt="Assembled temperature monitor enclosure" loading="lazy" decoding="async" />
+            <div class="project-body">
+              <div class="project-heading">
+                <p class="portfolio-label">Smart Device</p>
+                <h3 id="project-room_temperature_monitor">Room Temperature Monitor</h3>
+              </div>
+              <div class="project-details">
+                <p>Designed interior enclosure parts and built a temperature display and alarm.</p>
+                <ul class="project-tags" aria-label="Skills"><li>Onshape</li><li>Arduino</li><li>Enclosure design</li><li>Circuit assembly</li></ul>
+              </div>
+            </div>
+          </a>
+        </li>
+        <li class="project-entry" data-project-types="smart-device">
+          <a href="src/embedded_linux_traffic_light/" aria-labelledby="project-embedded_linux_traffic_light">
+            <img class="project-visual" src="src/embedded_linux_traffic_light/cover.webp" alt="Physical traffic-light prototype during a test" loading="lazy" decoding="async" />
+            <div class="project-body">
+              <div class="project-heading">
+                <p class="portfolio-label">Smart Device</p>
+                <h3 id="project-embedded_linux_traffic_light">Embedded Linux Traffic Light</h3>
+              </div>
+              <div class="project-details">
+                <p>BeagleBone Black bring-up with a kernel-level GPIO application.</p>
+                <ul class="project-tags" aria-label="Skills"><li>Embedded Linux</li><li>BeagleBone Black</li><li>GPIO</li><li>Kernel modules</li></ul>
+              </div>
+            </div>
+          </a>
+        </li>
+        <li class="project-entry" data-project-types="software">
+          <a href="src/itbench/" aria-labelledby="project-itbench">
+            <img class="project-visual project-image-contain" src="src/itbench/itbench.png" alt="ITBench project graphic" loading="lazy" decoding="async" />
+            <div class="project-body">
+              <div class="project-heading">
+                <p class="portfolio-label">Software &amp; Computing</p>
+                <h3 id="project-itbench">ITBench</h3>
+              </div>
+              <div class="project-details">
+                <p>Cloud-inspired scenarios for evaluating site reliability workflows.</p>
+                <ul class="project-tags" aria-label="Skills"><li>Kubernetes</li><li>Docker</li><li>Observability</li><li>Ansible</li></ul>
+              </div>
+            </div>
+          </a>
+        </li>
+        <li class="project-entry" data-project-types="software">
+          <a href="src/inventory_optimizer/" aria-labelledby="project-inventory_optimizer">
+            <img class="project-visual project-image-contain" src="src/inventory_optimizer/cover.webp" alt="Inventory Optimizer desktop dashboard" loading="lazy" decoding="async" />
+            <div class="project-body">
+              <div class="project-heading">
+                <p class="portfolio-label">Software &amp; Computing</p>
+                <h3 id="project-inventory_optimizer">Inventory Optimizer</h3>
+              </div>
+              <div class="project-details">
+                <p>Inventory tracking and demand forecasting for a desktop application.</p>
+                <ul class="project-tags" aria-label="Skills"><li>Electron</li><li>Python</li><li>MongoDB</li><li>Forecasting</li></ul>
+              </div>
+            </div>
+          </a>
+        </li>
+        <li class="project-entry" data-project-types="software">
+          <a href="src/pintos_operating_systems/" aria-labelledby="project-pintos_operating_systems">
+            <img class="project-visual project-image-contain" src="src/pintos_operating_systems/cover.webp" alt="Pintos kernel test during a lab run" loading="lazy" decoding="async" />
+            <div class="project-body">
+              <div class="project-heading">
+                <p class="portfolio-label">Software &amp; Computing</p>
+                <h3 id="project-pintos_operating_systems">Pintos Operating Systems</h3>
+              </div>
+              <div class="project-details">
+                <p>Kernel labs covering threads, system calls, and virtual memory.</p>
+                <ul class="project-tags" aria-label="Skills"><li>C</li><li>Operating systems</li><li>Synchronization</li><li>Virtual memory</li></ul>
+              </div>
+            </div>
+          </a>
+        </li>
+        <li class="project-entry" data-project-types="software">
+          <a href="src/software_defined_networking/" aria-labelledby="project-software_defined_networking">
+            <img class="project-visual project-image-contain" src="src/software_defined_networking/cover.webp" alt="Packet trace from the Mininet network test" loading="lazy" decoding="async" />
+            <div class="project-body">
+              <div class="project-heading">
+                <p class="portfolio-label">Software &amp; Computing</p>
+                <h3 id="project-software_defined_networking">Software-Defined Networking</h3>
+              </div>
+              <div class="project-details">
+                <p>OpenFlow learning-switch behavior and Mininet benchmarks.</p>
+                <ul class="project-tags" aria-label="Skills"><li>OpenFlow</li><li>Mininet</li><li>POX</li><li>Packet analysis</li></ul>
+              </div>
+            </div>
+          </a>
+        </li>
+        <li class="project-entry" data-project-types="software">
+          <a href="src/whack_mole_fpga/" aria-labelledby="project-whack_mole_fpga">
+            <img class="project-visual" src="src/whack_mole_fpga/cover.webp" alt="FPGA Whack-a-Mole hardware demonstration" loading="lazy" decoding="async" />
+            <div class="project-body">
+              <div class="project-heading">
+                <p class="portfolio-label">Software &amp; Computing</p>
+                <h3 id="project-whack_mole_fpga">FPGA Whack-a-Mole</h3>
+              </div>
+              <div class="project-details">
+                <p>Verilog game logic, timers, VGA graphics, and mouse input.</p>
+                <ul class="project-tags" aria-label="Skills"><li>Verilog</li><li>FPGA</li><li>State machines</li><li>VGA</li></ul>
+              </div>
+            </div>
+          </a>
+        </li>
+        <li class="project-entry" data-project-types="software">
+          <a href="src/mips_pipeline_processor/" aria-labelledby="project-mips_pipeline_processor">
+            <img class="project-visual" src="src/mips_pipeline_processor/cover.webp" alt="MIPS pipeline processor hardware setup" loading="lazy" decoding="async" />
+            <div class="project-body">
+              <div class="project-heading">
+                <p class="portfolio-label">Software &amp; Computing</p>
+                <h3 id="project-mips_pipeline_processor">MIPS Pipeline Processor</h3>
+              </div>
+              <div class="project-details">
+                <p>Five-stage HDL processor with hazard handling and ALU work.</p>
+                <ul class="project-tags" aria-label="Skills"><li>HDL</li><li>CPU architecture</li><li>Pipelining</li><li>Digital logic</li></ul>
+              </div>
+            </div>
+          </a>
+        </li>
+        <li class="project-entry" data-project-types="software">
+          <a href="src/world_population_sustainability/" aria-labelledby="project-world_population_sustainability">
+            <img class="project-visual project-image-contain" src="src/world_population_sustainability/MATLAB1.png" alt="MATLAB output from the sustainability analysis" loading="lazy" decoding="async" />
+            <div class="project-body">
+              <div class="project-heading">
+                <p class="portfolio-label">Software &amp; Computing</p>
+                <h3 id="project-world_population_sustainability">Population &amp; Sustainability Analysis</h3>
+              </div>
+              <div class="project-details">
+                <p>A MATLAB study of crop production and population trends.</p>
+                <ul class="project-tags" aria-label="Skills"><li>MATLAB</li><li>Data analysis</li><li>Statistical modeling</li></ul>
+              </div>
+            </div>
+          </a>
+        </li>
+        <li class="project-entry" data-project-types="software">
+          <a href="src/connectfour_game/" aria-labelledby="project-connectfour_game">
+            <img class="project-visual project-image-contain" src="src/connectfour_game/Connect4GUI.png" alt="Connect Four game interface" loading="lazy" decoding="async" />
+            <div class="project-body">
+              <div class="project-heading">
+                <p class="portfolio-label">Software &amp; Computing</p>
+                <h3 id="project-connectfour_game">Connect Four</h3>
+              </div>
+              <div class="project-details">
+                <p>A console game expanded to a Pygame interface.</p>
+                <ul class="project-tags" aria-label="Skills"><li>Python</li><li>Pygame</li><li>Game logic</li></ul>
+              </div>
+            </div>
+          </a>
+        </li>
+        <li class="project-entry" data-project-types="software">
+          <a href="src/engineering_portfolio/" aria-labelledby="project-engineering_portfolio">
+            <img class="project-visual" src="src/engineering_portfolio/cover.webp" alt="Screenshot of the engineering portfolio homepage" loading="lazy" decoding="async" />
+            <div class="project-body">
+              <div class="project-heading">
+                <p class="portfolio-label">Software &amp; Computing</p>
+                <h3 id="project-engineering_portfolio">Engineering Portfolio</h3>
+              </div>
+              <div class="project-details">
+                <p>The original project documenting this portfolio’s web implementation.</p>
+                <ul class="project-tags" aria-label="Skills"><li>React</li><li>Tailwind CSS</li><li>Git</li></ul>
+              </div>
+            </div>
+          </a>
+        </li>
+      </ul>
+    </section>
+  </main>
+  <footer class="contact-footer" id="contact">
+    <div class="contact-footer-inner">
+      <div>
+        <h2>Contact</h2>
+        <p class="contact-footer-revision">Rev: <time datetime="2026-11">Nov 2026</time></p>
+      </div>
+      <nav aria-label="Contact links">
+        <ul>
+          <li><a href="mailto:preed2027@berkeley.edu">preed2027@berkeley.edu</a></li>
+          <li><a href="https://www.linkedin.com/in/pree-d/">LinkedIn</a></li>
+          <li><a href="https://github.com/preespp">GitHub</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+</body>
 </html>

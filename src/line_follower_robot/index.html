@@ -1,108 +1,90 @@
 <!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>ROS2 Line-Follower Robot — PID, Kinematics, Vision | Pree Simphliphan</title>
-    <meta name="description" content="Two-wheel robot on a Libre SBC: ROS2 nodes for camera processing, kinematics modeling, PID tuning, motor control, and a custom dashboard." />
-    <link rel="canonical" href="https://preespp.github.io/all-projects/src/line_follower_robot/index.html" />
-    <meta property="og:type" content="article" />
-    <meta property="og:url" content="https://preespp.github.io/all-projects/src/line_follower_robot/index.html" />
-    <meta property="og:title" content="ROS2 Line-Follower Robot — PID, Kinematics, Vision | Pree Simphliphan" />
-    <meta property="og:description" content="Two-wheel robot on a Libre SBC: ROS2 nodes for camera processing, kinematics modeling, PID tuning, motor control, and a custom dashboard." />
-    <meta property="og:image" content="https://preespp.github.io/all-projects/src/line_follower_robot/oscilloscope_to_troubleshootencoder.JPG" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-    href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap"
-    rel="stylesheet"
-    />
-    <link rel="stylesheet" href="../../styles.css" />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Line-Follower Robot | Pree Simphliphan</title>
+  <meta name="description" content="I integrated camera perception, motor encoders, and a PID controller on a two-wheel robot. The prototype demonstrated line tracking on a taped course." />
+  <link rel="canonical" href="https://preespp.github.io/all-projects/src/line_follower_robot/" />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://preespp.github.io/all-projects/src/line_follower_robot/" />
+  <meta property="og:title" content="Line-Follower Robot | Pree Simphliphan" />
+  <meta property="og:description" content="I integrated camera perception, motor encoders, and a PID controller on a two-wheel robot. The prototype demonstrated line tracking on a taped course." />
+  <meta property="og:image" content="https://preespp.github.io/all-projects/src/line_follower_robot/cover.webp" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="stylesheet" href="../../styles.css" />
+  <link rel="stylesheet" href="../../portfolio.css" />
+  <script src="../../script.js" defer></script>
 </head>
-<body class="light" id="top">
-    <header class="header center">
-        <h3>
-          <a href="https://preespp.github.io" class="link">Pree Simphliphan</a>
-        </h3>
-        <nav class="nav center">
-          <ul class="nav__list center">
-            <li class="nav__list-item">
-              <a class="link link--nav" href="../../index.html">All Projects</a>
-            </li>
-          </ul>
-          <button type="button" aria-label="toggle theme" class="btn btn--icon">
-            <span aria-hidden="true" id="btn-theme" class="icon icon--theme">&#9789;</span>
-          </button>
-          <button type="button" aria-label="toggle navigation" class="btn btn--icon nav__hamburger">
-           <span aria-hidden="true" id="btn-hamburger" class="icon icon--menu">&#9776;</span>
-          </button>
-        </nav>
-      </header>
-    <main>
-          <div class="subpage-back">
-            <a href="../../index.html" class="btn btn--outline">Back to All Projects</a>
-          </div>
-          <div class="about center">
-            <h1 class="center">2-Wheel Line Follower Robot</h1>
-            <h4 class="about__role center">Spring 2025</h4>
-          </div>
-          <div class="project-detail">
-            <section class="detail-card">
-              <h2>Project Description</h2>
-              <p>This project involved building a two-wheel line-following robot using a Libre Computer as the embedded platform. The robot combined camera-based perception, encoder feedback, and ROS2-based software to track a path and convert sensor input into stable motion.</p>
-              <p>I enjoyed this project because it tied together controls, perception, and robotics software in one system. It also pushed me to think carefully about how to model differential-drive motion and visualize what the controller was doing in real time. And, I enjoyed working in pair with classmates in each step of the development process.</p>
-            </section>
-            <section class="detail-card">
-              <h2>My Responsibilities</h2>
-              <ul class="detail-list">
-                <li>Developed the robot in Python and ROS2, integrating a camera for line detection and motor encoders for differential-drive modeling.</li>
-                <li>Implemented ROS2 nodes for image segmentation, motor commands, and PID control.</li>
-                <li>Published velocity commands and tracked error signals for controller tuning.</li>
-                <li>Built rqt and dashboard interfaces to visualize heading, linear speed, and angular speed.</li>
-              </ul>
-            </section>
-            <section class="detail-card">
-              <h2>Skills I Learned</h2>
-              <ul class="detail-list">
-                <li>ROS2 package design and node-based robotics software.</li>
-                <li>PID tuning and differential-drive kinematics.</li>
-                <li>Camera-based line detection and robotics debugging workflows.</li>
-                <li>Telemetry dashboards for real-time robot visualization.</li>
-              </ul>
-            </section>
-            <section class="detail-card">
-              <h2>Photos</h2>
-              <div class="photo-grid">
-                <figure>
-                  <img src="oscilloscope_to_troubleshootencoder.JPG" alt="oscilloscope used to troubleshoot encoder" height="450">
-                  <figcaption>Using an oscilloscope to troubleshoot the encoder.</figcaption>
-                </figure>
-                <figure>
-                  <video height="450" controls>
-                    <source src="First_Lab_PID_Tuning.MOV" type="video/mp4">
-                  </video>
-                  <figcaption>Early PID tuning during lab testing.</figcaption>
-                </figure>
-                <figure>
-                  <video height="450" controls>
-                    <source src="line_following_robot_test.mov" type="video/mp4">
-                  </video>
-                  <figcaption>Line-following robot test run.</figcaption>
-                </figure>
-              </div>
-            </section>
-          </div>
-    </main>
-    <footer class="footer">
-    </footer>
-    <div class="scroll-container">
-    <div class="scroll-top">
-        <a aria-label="Scroll up" href="#top">
-        <span aria-hidden="true" class="icon icon--top">&#8593;</span>
-        </a>
+<body class="light portfolio-page" id="top">
+  <a class="portfolio-skip" href="#main">Skip to content</a>
+  <header class="portfolio-header">
+    <div class="portfolio-header-inner">
+      <a class="portfolio-brand" href="https://preespp.github.io/">Pree Simphliphan</a>
+      <nav class="portfolio-nav" aria-label="Main navigation">
+        <a href="../../index.html">All Projects</a>
+        <a href="../../mechanical-design/">Mechanical Design</a>
+        <button type="button" class="portfolio-theme" aria-label="toggle theme" aria-pressed="false">
+          <span id="btn-theme" aria-hidden="true">☾</span>
+        </button>
+      </nav>
     </div>
+  </header>
+  <main id="main">
+    <p class="case-back"><a class="text-link" href="../../index.html">Back to All Projects</a></p>
+    <div class="case-lead">
+      <div>
+        <p class="portfolio-label">Hardware controls · Boston University</p>
+        <h1>Line-Follower Robot</h1>
+        <p class="case-summary">I integrated camera perception, motor encoders, and a PID controller on a two-wheel robot. The prototype demonstrated line tracking on a taped course.</p>
+        <dl class="case-meta">
+          <div><dt>Role</dt><dd>Controls and hardware integration</dd></div>
+          <div><dt>Dates</dt><dd>Spring 2025</dd></div>
+        </dl>
+      </div>
+      <figure class="case-figure">
+        <img src="cover.webp" alt="Two-wheel robot following a taped line across the lab floor" />
+        <figcaption>Still from the physical track test.</figcaption>
+      </figure>
     </div>
-    <script src="../../script.js"></script>
+    <section class="case-section">
+      <h2>From camera to wheel motion</h2>
+      <p>The camera provided line position and the encoders provided wheel feedback. We used differential-drive kinematics and ROS 2 nodes for image segmentation, PID control, and motor commands to turn that feedback into steering commands.</p>
+    </section>
+    <section class="case-section">
+      <h2>Encoder troubleshooting and PID tuning</h2>
+      <p>I used an oscilloscope to troubleshoot an encoder, then tracked the controller’s error and velocity commands during tuning. The rqt tools and dashboard exposed heading, linear speed, and angular speed while we ran the robot.</p>
+      <div class="evidence-grid">
+        <figure class="case-figure">
+        <img src="oscilloscope_to_troubleshootencoder.JPG" alt="Oscilloscope used to troubleshoot a robot motor encoder" loading="lazy" />
+        <figcaption>Bench troubleshooting of the encoder signal.</figcaption>
+      </figure>
+        <figure class="case-figure">
+        <video controls playsinline preload="none" aria-label="Early PID tuning on the lab course.">
+          <source src="pid-tuning.mp4" type="video/mp4" />
+          <a href="pid-tuning.mp4">Download the test video</a>
+        </video>
+        <figcaption>Early PID tuning on the lab course.</figcaption>
+      </figure>
+      </div>
+    </section>
+    <section class="case-section">
+      <h2>Track test</h2>
+      <p>The final run shows the physical robot following the taped track under camera-based control.</p>
+      <div class="evidence-grid">
+        <figure class="case-figure">
+        <video controls playsinline preload="none" poster="cover.webp" aria-label="Line-following test run on the taped course.">
+          <source src="track-test.mp4" type="video/mp4" />
+          <a href="track-test.mp4">Download the test video</a>
+        </video>
+        <figcaption>Line-following test run on the taped course.</figcaption>
+      </figure>
+      </div>
+    </section>
+  </main>
+  <footer class="portfolio-footer">
+    <a class="text-link" href="https://preespp.github.io/">Portfolio home</a>
+    <a class="text-link" href="#top">Back to top</a>
+  </footer>
 </body>
 </html>

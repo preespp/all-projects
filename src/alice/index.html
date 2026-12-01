@@ -1,128 +1,84 @@
 <!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>ALICE: Local-First AI Pill Dispenser (MakeMIT x Harvard 2026) | Pree Simphliphan</title>
-    <meta name="description" content="A local-first AI smart pill dispenser built in one hackathon weekend — face recognition, guided dispensing, Gemini-assisted health workflows, and real-time ESP32 hardware integration." />
-    <link rel="canonical" href="https://preespp.github.io/all-projects/src/alice/index.html" />
-    <meta property="og:type" content="article" />
-    <meta property="og:url" content="https://preespp.github.io/all-projects/src/alice/index.html" />
-    <meta property="og:title" content="ALICE: Local-First AI Pill Dispenser (MakeMIT x Harvard 2026) | Pree Simphliphan" />
-    <meta property="og:description" content="A local-first AI smart pill dispenser built in one hackathon weekend — face recognition, guided dispensing, Gemini-assisted health workflows, and real-time ESP32 hardware integration." />
-    <meta property="og:image" content="https://preespp.github.io/all-projects/src/alice/alice.png" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-    href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap"
-    rel="stylesheet"
-    />
-    <link rel="stylesheet" href="../../styles.css" />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ALICE · Pill Dispenser Prototype | Pree Simphliphan</title>
+  <meta name="description" content="In a weekend prototype build, I helped connect the dispenser’s ESP32 hardware to the companion application." />
+  <link rel="canonical" href="https://preespp.github.io/all-projects/src/alice/" />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://preespp.github.io/all-projects/src/alice/" />
+  <meta property="og:title" content="ALICE · Pill Dispenser Prototype | Pree Simphliphan" />
+  <meta property="og:description" content="In a weekend prototype build, I helped connect the dispenser’s ESP32 hardware to the companion application." />
+  <meta property="og:image" content="https://preespp.github.io/all-projects/src/alice/alice_setup.JPG" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="stylesheet" href="../../styles.css" />
+  <link rel="stylesheet" href="../../portfolio.css" />
+  <script src="../../script.js" defer></script>
 </head>
-<body class="light" id="top">
-    <header class="header center">
-        <h3>
-          <a href="https://preespp.github.io" class="link">Pree Simphliphan</a>
-        </h3>
-        <nav class="nav center">
-          <ul class="nav__list center">
-            <li class="nav__list-item">
-              <a class="link link--nav" href="../../index.html">All Projects</a>
-            </li>
-          </ul>
-          <button type="button" aria-label="toggle theme" class="btn btn--icon">
-            <span aria-hidden="true" id="btn-theme" class="icon icon--theme">&#9789;</span>
-          </button>
-          <button type="button" aria-label="toggle navigation" class="btn btn--icon nav__hamburger">
-           <span aria-hidden="true" id="btn-hamburger" class="icon icon--menu">&#9776;</span>
-          </button>
-        </nav>
-      </header>
-    <main>
-          <div class="subpage-back">
-            <a href="../../index.html" class="btn btn--outline">Back to All Projects</a>
-          </div>
-          <div class="about center">
-            <h1 class="center">ALICE</h1>
-            <h1 class="center">AI Life Improvement & Care Expert</h1>
-            <h4 class="about__role center">MakeMIT x Harvard 2026 Project</h4>
-          </div>
-          <div class="project-detail">
-            <section class="detail-card">
-              <h2>Project Description</h2>
-              <p>ALICE is a local-first AI smart pill dispenser created to help people manage multiple medications more safely at home. The project combined guided dispensing, embedded hardware, and AI-assisted workflows to make medication management feel more private, reliable, and supportive.</p>
-              <p>I worked on the system during MakeMIT x Harvard 2026, where the pace was fast and every part of the stack had to come together quickly. My role focused on turning the idea into a working product by strengthening the software-hardware connection and improving real-time responsiveness.</p>
-            </section>
-            <section class="detail-card">
-              <h2>My Responsibilities</h2>
-              <ul class="detail-list">
-                <li>Developed backend APIs to support AI-assisted medication workflows for the frontend.</li>
-                <li>Researched and integrated Gemini API capabilities into the project stack.</li>
-                <li>Worked on low-level hardware integration with ESP32.</li>
-                <li>Optimized the system for more reliable real-time performance.</li>
-              </ul>
-            </section>
-            <section class="detail-card">
-              <h2>Skills I Learned</h2>
-              <ul class="detail-list">
-                <li>Rapid prototyping under hackathon timelines.</li>
-                <li>AI API integration for health-oriented workflows.</li>
-                <li>Embedded integration and performance tuning with ESP32.</li>
-                <li>Full-stack coordination between device behavior and frontend user flows.</li>
-              </ul>
-            </section>
-            <section class="detail-card">
-              <h2>Project Links</h2>
-              <div class="detail-links">
-                <a href="https://github.com/preespp/MakeMIT_2026_Team7">
-                  <span class="btn btn--outline">GitHub</span>
-                </a>
-                <a href="https://devpost.com/software/smart-ai-medical-home-device-something">
-                  <span class="btn btn--outline">Major League Hacking Devpost</span>
-                </a>
-              </div>
-            </section>
-            <section class="detail-card">
-              <h2>Photos</h2>
-              <div class="photo-grid">
-                <figure>
-                  <img src="alice.png" alt="ALICE project" height="450">
-                  <figcaption>ALICE project preview.</figcaption>
-                </figure>
-              </div>
-              <div class="photo-grid">
-                <figure>
-                  <img src="alice_team.JPG" alt="ALICE team" height="450">
-                  <figcaption>Our team at the MakeMIT x Harvard 2026 competition.</figcaption>
-                </figure>
-              </div>
-              <div class="photo-grid">
-                <figure>
-                  <img src="alice_setup.JPG" alt="ALICE testing" height="450">
-                  <figcaption>Testing ALICE</figcaption>
-                </figure>
-              </div>
-              <div class="photo-grid">
-                <figure>
-                  <video height="450" controls>
-                    <source src="alice_demo.MP4" type="video/mp4">
-                  </video>
-                  <figcaption>Demo Video</figcaption>
-                </figure>
-              </div>
-            </section>
-          </div>
-    </main>
-    <footer class="footer">
-    </footer>
-    <div class="scroll-container">
-    <div class="scroll-top">
-        <a aria-label="Scroll up" href="#top">
-        <span aria-hidden="true" class="icon icon--top">&#8593;</span>
-        </a>
+<body class="light portfolio-page" id="top">
+  <a class="portfolio-skip" href="#main">Skip to content</a>
+  <header class="portfolio-header">
+    <div class="portfolio-header-inner">
+      <a class="portfolio-brand" href="https://preespp.github.io/">Pree Simphliphan</a>
+      <nav class="portfolio-nav" aria-label="Main navigation">
+        <a href="../../index.html">All Projects</a>
+        <a href="../../mechanical-design/">Mechanical Design</a>
+        <button type="button" class="portfolio-theme" aria-label="toggle theme" aria-pressed="false">
+          <span id="btn-theme" aria-hidden="true">☾</span>
+        </button>
+      </nav>
     </div>
+  </header>
+  <main id="main">
+    <p class="case-back"><a class="text-link" href="../../index.html">Back to All Projects</a></p>
+    <div class="case-lead">
+      <div>
+        <p class="portfolio-label">MakeMIT × Harvard 2026</p>
+        <h1>ALICE · Pill Dispenser Prototype</h1>
+        <p class="case-summary">In a weekend prototype build, I helped connect the dispenser’s ESP32 hardware to the companion application.</p>
+        <dl class="case-meta">
+          <div><dt>Role</dt><dd>Embedded integration and application interface</dd></div>
+          <div><dt>Dates</dt><dd>2026 hackathon</dd></div>
+        </dl>
+      </div>
+      <figure class="case-figure">
+        <img src="alice_setup.JPG" alt="ALICE prototype and electronics during testing" />
+        <figcaption>Prototype test setup at the hackathon.</figcaption>
+      </figure>
     </div>
-    <script src="../../script.js"></script>
+    <section class="case-section">
+      <h2>Prototype brief</h2>
+      <p>The team prototyped a device to guide users through dispensing multiple medications at home. My part of the build focused on the interface between the device and the application.</p>
+    </section>
+    <section class="case-section">
+      <h2>Device and application integration</h2>
+      <p>I supported low-level ESP32 integration, built backend interfaces for the application, and worked on responsiveness during system integration.</p>
+    </section>
+    <section class="case-section">
+      <h2>Prototype demonstration</h2>
+      <p>The demo shows the assembled hackathon device and its dispensing workflow.</p>
+      <div class="evidence-grid">
+        <figure class="case-figure">
+        <video controls playsinline preload="none" aria-label="ALICE dispenser prototype demonstration.">
+          <source src="alice_demo.MP4" type="video/mp4" />
+          <a href="alice_demo.MP4">Download the test video</a>
+        </video>
+        <figcaption>ALICE dispenser prototype demonstration.</figcaption>
+      </figure>
+      </div>
+    </section>
+    <section class="case-section">
+      <h2>Project resources</h2>
+      <ul class="case-links">
+        <li><a class="text-link" href="https://github.com/preespp/MakeMIT_2026_Team7">GitHub</a></li>
+        <li><a class="text-link" href="https://devpost.com/software/smart-ai-medical-home-device-something">Major League Hacking Devpost</a></li>
+      </ul>
+    </section>
+  </main>
+  <footer class="portfolio-footer">
+    <a class="text-link" href="https://preespp.github.io/">Portfolio home</a>
+    <a class="text-link" href="#top">Back to top</a>
+  </footer>
 </body>
 </html>

@@ -1,130 +1,87 @@
 <!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Room Occupancy Monitor with Mechanical Actuation | Pree Simphliphan</title>
-    <meta name="description" content="IoT device that counts room occupancy and actuates a mechanical barrier when limits are exceeded — firmware, enclosure design, project management." />
-    <link rel="canonical" href="https://preespp.github.io/all-projects/src/room_occupancy_monitor/index.html" />
-    <meta property="og:type" content="article" />
-    <meta property="og:url" content="https://preespp.github.io/all-projects/src/room_occupancy_monitor/index.html" />
-    <meta property="og:title" content="Room Occupancy Monitor with Mechanical Actuation | Pree Simphliphan" />
-    <meta property="og:description" content="IoT device that counts room occupancy and actuates a mechanical barrier when limits are exceeded — firmware, enclosure design, project management." />
-    <meta property="og:image" content="https://preespp.github.io/all-projects/src/room_occupancy_monitor/CADRoomBox.png" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-    href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap"
-    rel="stylesheet"
-    />
-    <link rel="stylesheet" href="../../styles.css" />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Room Occupancy Monitor | Pree Simphliphan</title>
+  <meta name="description" content="Our team built a room-capacity prototype that counted people entering and leaving and used a mechanical actuator to respond when the room reached its limit." />
+  <link rel="canonical" href="https://preespp.github.io/all-projects/src/room_occupancy_monitor/" />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://preespp.github.io/all-projects/src/room_occupancy_monitor/" />
+  <meta property="og:title" content="Room Occupancy Monitor | Pree Simphliphan" />
+  <meta property="og:description" content="Our team built a room-capacity prototype that counted people entering and leaving and used a mechanical actuator to respond when the room reached its limit." />
+  <meta property="og:image" content="https://preespp.github.io/all-projects/src/room_occupancy_monitor/RoomBox2.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="stylesheet" href="../../styles.css" />
+  <link rel="stylesheet" href="../../portfolio.css" />
+  <script src="../../script.js" defer></script>
 </head>
-<body class="light" id="top">
-    <header class="header center">
-        <h3>
-          <a href="https://preespp.github.io" class="link">Pree Simphliphan</a>
-        </h3>
-  
-        <nav class="nav center">
-          <ul class="nav__list center">
-            <li class="nav__list-item">
-              <a class="link link--nav" href="../../index.html">All Projects</a>
-            </li>
-          </ul>
-  
-          <button type="button" aria-label="toggle theme" class="btn btn--icon">
-            <span aria-hidden="true" id="btn-theme" class="icon icon--theme">&#9789;</span>
-          </button>
-  
-          <button type="button" aria-label="toggle navigation" class="btn btn--icon nav__hamburger">
-           <span aria-hidden="true" id="btn-hamburger" class="icon icon--menu">&#9776;</span>
-          </button>
-        </nav>
-      </header>
-
-    <main>
-          <div class="subpage-back">
-            <a href="../../index.html" class="btn btn--outline">Back to All Projects</a>
-          </div>
-          <div class="about center">
-            <h1 class="center">Room Occupancy Monitor</h1>
-            <h1 class="center">Embedded Firmware Device</h1>
-            <h4 class="about__role center">Computer Engineer</h4>
-          </div>
-          <div class="project-detail">
-            <section class="detail-card">
-              <h2>Project Description</h2>
-              <p>Room Occupancy Monitor is a multidisciplinary engineering design 4-memberproject built to monitor how many people enter and leave a room and prevent overcrowding once the maximum occupancy is reached. The project combined mechanical design, electronics, embedded firmware, and client-focused product development.</p>
-              <p>I worked on the Electrical and Computer Engineering side of the project, focusing on firmware, IoT capabilities, testing, and coordination across the team. It was one of my earliest experiences building a product for a real client need instead of just a class requirement.</p>
-            </section>
-            <section class="detail-card">
-              <h2>My Responsibilities</h2>
-              <ul class="detail-list">
-                <li>Built a room capacity monitor that used sensor data and a mechanical actuator to prevent overcrowding.</li>
-                <li>Optimized component selection to reduce the client's required cost by 41%.</li>
-                <li>Programmed firmware in C++ and added ESP32-based IoT capability through UART communication.</li>
-                <li>Performed electrical wiring, assembly, and testing and helped manage weekly tasks and reports.</li>
-              </ul>
-            </section>
-            <section class="detail-card">
-              <h2>Skills I Learned</h2>
-              <ul class="detail-list">
-                <li>Embedded firmware and hardware integration.</li>
-                <li>Cost-aware design and client-centered engineering.</li>
-                <li>Cross-disciplinary teamwork and project management.</li>
-                <li>Testing and validating a full physical prototype.</li>
-              </ul>
-            </section>
-            <section class="detail-card">
-              <h2>Project Links</h2>
-              <div class="detail-links">
-                <a href="https://github.com/preespp/Room-Occupancy-Monitor">
-                  <span class="btn btn--outline">GitHub</span>
-                </a>
-              </div>
-              <p style="margin-top: 1rem;">Final report and demo video are embedded below in the photos section.</p>
-            </section>
-            <section class="detail-card">
-              <h2>Photos</h2>
-              <div class="photo-grid">
-                <figure>
-                  <img src="CADRoomBox.png" alt="room occupancy monitor CAD" width="605" height="515">
-                  <figcaption>CAD design.</figcaption>
-                </figure>
-                <figure>
-                  <img src="RoomBoxPrototype.jpg" alt="room occupancy monitor first prototype" width="605" height="515">
-                  <figcaption>First prototype.</figcaption>
-                </figure>
-                <figure>
-                  <img src="RoomBox2.png" alt="room occupancy monitor final product" width="700" height="378">
-                  <figcaption>Final product.</figcaption>
-                </figure>
-                <figure>
-                  <iframe src="https://docs.google.com/document/d/e/2PACX-1vQWZyZMg1FewzHi46DjVht2dqE7_5Jq6c9aq3tyPF6p_inLLxGLeNcW6LNiGYBP5U6eEqxQp5V-pqhD/pub?embedded=true" width="825" height="500"></iframe>
-                  <figcaption>Final report.</figcaption>
-                </figure>
-                <figure>
-                  <iframe src="https://drive.google.com/file/d/1VofR0WLfPCYdPGviKaolLbvq4jVVZYxd/preview" allow="autoplay" width="600" height="300"></iframe>
-                  <figcaption>Demo video for the final product.</figcaption>
-                </figure>
-              </div>
-            </section>
-          </div>
-
-    </main>
-
-    <footer class="footer">
-    </footer>
-
-    <div class="scroll-container">
-    <div class="scroll-top">
-        <a aria-label="Scroll up" href="#top">
-        <span aria-hidden="true" class="icon icon--top">&#8593;</span>
-        </a>
+<body class="light portfolio-page" id="top">
+  <a class="portfolio-skip" href="#main">Skip to content</a>
+  <header class="portfolio-header">
+    <div class="portfolio-header-inner">
+      <a class="portfolio-brand" href="https://preespp.github.io/">Pree Simphliphan</a>
+      <nav class="portfolio-nav" aria-label="Main navigation">
+        <a href="../../index.html">All Projects</a>
+        <a href="../../mechanical-design/">Mechanical Design</a>
+        <button type="button" class="portfolio-theme" aria-label="toggle theme" aria-pressed="false">
+          <span id="btn-theme" aria-hidden="true">☾</span>
+        </button>
+      </nav>
     </div>
+  </header>
+  <main id="main">
+    <p class="case-back"><a class="text-link" href="../../index.html">Back to All Projects</a></p>
+    <div class="case-lead">
+      <div>
+        <p class="portfolio-label">Client-directed engineering design</p>
+        <h1>Room Occupancy Monitor</h1>
+        <p class="case-summary">Our team built a room-capacity prototype that counted people entering and leaving and used a mechanical actuator to respond when the room reached its limit.</p>
+        <dl class="case-meta">
+          <div><dt>Role</dt><dd>Firmware, electrical assembly, and testing</dd></div>
+          <div><dt>Context</dt><dd>Boston University · Engineering Design course</dd></div>
+          <div><dt>Team</dt><dd>Four people</dd></div>
+        </dl>
+      </div>
+      <figure class="case-figure">
+        <img src="RoomBox2.png" alt="Completed room occupancy monitor prototype" />
+        <figcaption>Final room occupancy prototype.</figcaption>
+      </figure>
     </div>
-
-    <script src="../../script.js"></script>
+    <section class="case-section">
+      <h2>Client requirement</h2>
+      <p>The device needed to track entry and exit and signal or respond when occupancy reached a defined limit. The team worked across enclosure design, electronics, and firmware.</p>
+    </section>
+    <section class="case-section">
+      <h2>Firmware and assembly</h2>
+      <p>I implemented the C++ firmware and added ESP32 connectivity through UART. I handled electrical wiring, helped assemble and test the device, and optimized component selection to meet the client’s budget.</p>
+    </section>
+    <section class="case-section">
+      <h2>Prototype evidence</h2>
+      <p>The prototype and final device show how the enclosure, sensors, and actuator were brought together.</p>
+      <div class="evidence-grid">
+        <figure class="case-figure">
+        <img src="RoomBoxPrototype.jpg" alt="First room occupancy monitor enclosure prototype" loading="lazy" />
+        <figcaption>Early prototype before final assembly.</figcaption>
+      </figure>
+        <figure class="case-figure">
+        <img src="RoomBox2.png" alt="Assembled room occupancy monitor" loading="lazy" />
+        <figcaption>The team’s final prototype.</figcaption>
+      </figure>
+      </div>
+    </section>
+    <section class="case-section">
+      <h2>Project resources</h2>
+      <ul class="case-links">
+        <li><a class="text-link" href="https://github.com/preespp/Room-Occupancy-Monitor">GitHub</a></li>
+        <li><a class="text-link" href="https://docs.google.com/document/d/e/2PACX-1vQWZyZMg1FewzHi46DjVht2dqE7_5Jq6c9aq3tyPF6p_inLLxGLeNcW6LNiGYBP5U6eEqxQp5V-pqhD/pub">Final report</a></li>
+        <li><a class="text-link" href="https://drive.google.com/file/d/1VofR0WLfPCYdPGviKaolLbvq4jVVZYxd/view">Prototype demo</a></li>
+      </ul>
+    </section>
+  </main>
+  <footer class="portfolio-footer">
+    <a class="text-link" href="https://preespp.github.io/">Portfolio home</a>
+    <a class="text-link" href="#top">Back to top</a>
+  </footer>
 </body>
 </html>

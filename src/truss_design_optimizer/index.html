@@ -1,97 +1,74 @@
 <!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Truss Design Optimizer — MATLAB + Fabrication | Pree Simphliphan</title>
-    <meta name="description" content="Designed and fabricated a cost- and load-optimized truss from MATLAB structural analysis, validated in lab testing." />
-    <link rel="canonical" href="https://preespp.github.io/all-projects/src/truss_design_optimizer/index.html" />
-    <meta property="og:type" content="article" />
-    <meta property="og:url" content="https://preespp.github.io/all-projects/src/truss_design_optimizer/index.html" />
-    <meta property="og:title" content="Truss Design Optimizer — MATLAB + Fabrication | Pree Simphliphan" />
-    <meta property="og:description" content="Designed and fabricated a cost- and load-optimized truss from MATLAB structural analysis, validated in lab testing." />
-    <meta property="og:image" content="https://preespp.github.io/all-projects/src/truss_design_optimizer/Trussresult.png" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-    href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap"
-    rel="stylesheet"
-    />
-    <link rel="stylesheet" href="../../styles.css" />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Truss Design | Pree Simphliphan</title>
+  <meta name="description" content="I used member buckling tests and MATLAB analysis to choose a practical truss design and fabricated the resulting structure." />
+  <link rel="canonical" href="https://preespp.github.io/all-projects/src/truss_design_optimizer/" />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://preespp.github.io/all-projects/src/truss_design_optimizer/" />
+  <meta property="og:title" content="Truss Design | Pree Simphliphan" />
+  <meta property="og:description" content="I used member buckling tests and MATLAB analysis to choose a practical truss design and fabricated the resulting structure." />
+  <meta property="og:image" content="https://preespp.github.io/all-projects/src/truss_design_optimizer/Truss.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="stylesheet" href="../../styles.css" />
+  <link rel="stylesheet" href="../../portfolio.css" />
+  <script src="../../script.js" defer></script>
 </head>
-<body class="light" id="top">
-    <header class="header center">
-        <h3>
-          <a href="https://preespp.github.io" class="link">Pree Simphliphan</a>
-        </h3>
-        <nav class="nav center">
-          <ul class="nav__list center">
-            <li class="nav__list-item">
-              <a class="link link--nav" href="../../index.html">All Projects</a>
-            </li>
-          </ul>
-          <button type="button" aria-label="toggle theme" class="btn btn--icon">
-            <span aria-hidden="true" id="btn-theme" class="icon icon--theme">&#9789;</span>
-          </button>
-          <button type="button" aria-label="toggle navigation" class="btn btn--icon nav__hamburger">
-           <span aria-hidden="true" id="btn-hamburger" class="icon icon--menu">&#9776;</span>
-          </button>
-        </nav>
-      </header>
-    <main>
-          <div class="subpage-back">
-            <a href="../../index.html" class="btn btn--outline">Back to All Projects</a>
-          </div>
-          <div class="about center">
-            <h1 class="center">Truss Design Optimizer</h1>
-            <h4 class="about__role center">Fall 2023</h4>
-          </div>
-          <div class="project-detail">
-            <section class="detail-card">
-              <h2>Project Description</h2>
-              <p>This project focused on designing and fabricating an efficient truss structure that balanced cost, weight, and load performance. MATLAB calculations and lab testing were used to compare designs and guide the final truss configuration.</p>
-            </section>
-            <section class="detail-card">
-              <h2>My Responsibilities</h2>
-              <ul class="detail-list">
-                <li>Fabricated the most effective and practical truss in terms of cost and maximum supported load.</li>
-                <li>Programmed a MATLAB algorithm to test maximum load and internal forces for each design.</li>
-                <li>Performed buckling lab tests to determine critical forces for materials at different lengths.</li>
-              </ul>
-            </section>
-            <section class="detail-card">
-              <h2>Skills I Learned</h2>
-              <ul class="detail-list">
-                <li>Structural analysis and design optimization.</li>
-                <li>MATLAB modeling for engineering decisions.</li>
-                <li>Connecting simulation results with fabrication and lab testing.</li>
-              </ul>
-            </section>
-            <section class="detail-card">
-              <h2>Photos</h2>
-              <div class="photo-grid">
-                <figure>
-                  <img src="Truss.jpg" alt="truss design" width="620" height="360">
-                  <figcaption>Fabricated truss structure.</figcaption>
-                </figure>
-                <figure>
-                  <img src="Trussresult.png" alt="truss result" width="620" height="360">
-                  <figcaption>Truss analysis and test result.</figcaption>
-                </figure>
-              </div>
-            </section>
-          </div>
-    </main>
-    <footer class="footer">
-    </footer>
-    <div class="scroll-container">
-    <div class="scroll-top">
-        <a aria-label="Scroll up" href="#top">
-        <span aria-hidden="true" class="icon icon--top">&#8593;</span>
-        </a>
+<body class="light portfolio-page" id="top">
+  <a class="portfolio-skip" href="#main">Skip to content</a>
+  <header class="portfolio-header">
+    <div class="portfolio-header-inner">
+      <a class="portfolio-brand" href="https://preespp.github.io/">Pree Simphliphan</a>
+      <nav class="portfolio-nav" aria-label="Main navigation">
+        <a href="../../index.html">All Projects</a>
+        <a href="../../mechanical-design/">Mechanical Design</a>
+        <button type="button" class="portfolio-theme" aria-label="toggle theme" aria-pressed="false">
+          <span id="btn-theme" aria-hidden="true">☾</span>
+        </button>
+      </nav>
     </div>
+  </header>
+  <main id="main">
+    <p class="case-back"><a class="text-link" href="../../index.html">Back to All Projects</a></p>
+    <div class="case-lead">
+      <div>
+        <p class="portfolio-label">Structural design · Boston University</p>
+        <h1>Truss Design</h1>
+        <p class="case-summary">I used member buckling tests and MATLAB analysis to choose a practical truss design and fabricated the resulting structure.</p>
+        <dl class="case-meta">
+          <div><dt>Role</dt><dd>Structural analysis, lab testing, and fabrication</dd></div>
+          <div><dt>Dates</dt><dd>Fall 2023</dd></div>
+        </dl>
+      </div>
+      <figure class="case-figure">
+        <img src="Truss.jpg" alt="Fabricated truss on a work surface" />
+        <figcaption>The fabricated truss.</figcaption>
+      </figure>
     </div>
-    <script src="../../script.js"></script>
+    <section class="case-section">
+      <h2>Design constraints</h2>
+      <p>The project required a structure that balanced supported load, material cost, and practical fabrication. I tested materials at different member lengths to estimate their critical buckling loads.</p>
+    </section>
+    <section class="case-section">
+      <h2>Compare layouts and choose a build</h2>
+      <p>I wrote a MATLAB model to calculate member forces and compare candidate layouts by estimated load capacity and cost. The model identified critical members and helped guide which layout to fabricate.</p>
+    </section>
+    <section class="case-section">
+      <h2>Calculated result</h2>
+      <p>The analysis output lists a theoretical load of 56 oz for the selected configuration, along with member forces, support reactions, and the critical member. The photo shows the fabricated truss.</p>
+      <div class="evidence-grid">
+        <figure class="case-figure">
+        <img src="Trussresult.png" alt="MATLAB output listing member forces, reactions, and a theoretical load" loading="lazy" />
+        <figcaption>Calculated result for the selected layout.</figcaption>
+      </figure>
+      </div>
+    </section>
+  </main>
+  <footer class="portfolio-footer">
+    <a class="text-link" href="https://preespp.github.io/">Portfolio home</a>
+    <a class="text-link" href="#top">Back to top</a>
+  </footer>
 </body>
 </html>

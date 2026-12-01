@@ -1,116 +1,98 @@
 <!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Extending ITBench SRE Fault Scenarios with IBM | Pree Simphliphan</title>
-    <meta name="description" content="Open-source research with IBM engineer mentorship: realistic Kubernetes fault scenarios for AI-agent SRE benchmarking using Docker, Prometheus, Jaeger, and OpenTelemetry." />
-    <link rel="canonical" href="https://preespp.github.io/all-projects/src/itbench/index.html" />
-    <meta property="og:type" content="article" />
-    <meta property="og:url" content="https://preespp.github.io/all-projects/src/itbench/index.html" />
-    <meta property="og:title" content="Extending ITBench SRE Fault Scenarios with IBM | Pree Simphliphan" />
-    <meta property="og:description" content="Open-source research with IBM engineer mentorship: realistic Kubernetes fault scenarios for AI-agent SRE benchmarking using Docker, Prometheus, Jaeger, and OpenTelemetry." />
-    <meta property="og:image" content="https://preespp.github.io/all-projects/src/itbench/itbench.png" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-    href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap"
-    rel="stylesheet"
-    />
-    <link rel="stylesheet" href="../../styles.css" />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ITBench Site Reliability Scenarios | Pree Simphliphan</title>
+  <meta name="description" content="I developed failure scenarios for evaluating site reliability workflows across Kubernetes-deployed microservices." />
+  <link rel="canonical" href="https://preespp.github.io/all-projects/src/itbench/" />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://preespp.github.io/all-projects/src/itbench/" />
+  <meta property="og:title" content="ITBench Site Reliability Scenarios | Pree Simphliphan" />
+  <meta property="og:description" content="I developed failure scenarios for evaluating site reliability workflows across Kubernetes-deployed microservices." />
+  <meta property="og:image" content="https://preespp.github.io/all-projects/src/itbench/itbench.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="stylesheet" href="../../styles.css" />
+  <link rel="stylesheet" href="../../portfolio.css" />
+  <script src="../../script.js" defer></script>
 </head>
-<body class="light" id="top">
-    <header class="header center">
-        <h3>
-          <a href="https://preespp.github.io" class="link">Pree Simphliphan</a>
-        </h3>
-        <nav class="nav center">
-          <ul class="nav__list center">
-            <li class="nav__list-item">
-              <a class="link link--nav" href="../../index.html">All Projects</a>
-            </li>
-          </ul>
-          <button type="button" aria-label="toggle theme" class="btn btn--icon">
-            <span aria-hidden="true" id="btn-theme" class="icon icon--theme">&#9789;</span>
-          </button>
-          <button type="button" aria-label="toggle navigation" class="btn btn--icon nav__hamburger">
-           <span aria-hidden="true" id="btn-hamburger" class="icon icon--menu">&#9776;</span>
-          </button>
-        </nav>
-      </header>
-    <main>
-          <div class="subpage-back">
-            <a href="../../index.html" class="btn btn--outline">Back to All Projects</a>
-          </div>
-          <div class="about center">
-            <h1 class="center">Extending Site Reliability Engineering</h1>
-            <h1 class="center">Fault Mechanisms within ITBench</h1>
-            <h4 class="about__role center">Fall 2025</h4>
-          </div>
-          <div class="project-detail">
-            <section class="detail-card">
-              <h2>Project Description</h2>
-              <p>This project extended the fault mechanisms used in ITBench, an open-source research framework for site reliability engineering supported by IBM mentors. The goal was to model failure scenarios that resemble real cloud incidents so distributed systems can be benchmarked under more realistic stress conditions.</p>
-              <p>I worked on fault injection across Kubernetes-deployed microservices running on a remote AWS cluster. The project gave me hands-on experience with cloud-native tooling, observability pipelines, and the practical side of designing failures that expose resilience weaknesses.</p>
-            </section>
-            <section class="detail-card">
-              <h2>My Responsibilities</h2>
-              <ul class="detail-list">
-                <li>Implemented fault injection mechanisms inspired by incidents from AWS, GCP, Azure, and IBM Cloud.</li>
-                <li>Developed application-level, container-level, and multi-service coordination fault scenarios in Kubernetes-based microservices.</li>
-                <li>Worked with Docker, Kubernetes, Prometheus, Jaeger, OpenTelemetry, Chaos Mesh, YAML, and Ansible playbooks.</li>
-                <li>Contributed through Agile sprint planning, Git workflows, and peer code reviews.</li>
-              </ul>
-            </section>
-            <section class="detail-card">
-              <h2>Skills I Learned</h2>
-              <ul class="detail-list">
-                <li>Cloud-native fault injection and resilience testing.</li>
-                <li>Kubernetes deployment patterns and microservice observability.</li>
-                <li>Infrastructure automation with YAML and Ansible.</li>
-                <li>Research collaboration with industry mentors.</li>
-              </ul>
-            </section>
-            <section class="detail-card">
-              <h2>Project Links</h2>
-              <div class="detail-links">
-                <a href="https://github.com/itbench-hub/ITBench-Scenarios">
-                  <span class="btn btn--outline">GitHub</span>
-                </a>
-                <a href="https://github.com/EC528-Fall-2025/XFault-ITBench">
-                  <span class="btn btn--outline">Project Demo Repo</span>
-                </a>
-              </div>
-            </section>
-            <section class="detail-card">
-              <h2>Photos</h2>
-              <div class="photo-grid">
-                <figure>
-                  <img src="itbench.png" alt="ITBench project" width="700" height="380">
-                  <figcaption>ITBench project preview.</figcaption>
-                </figure>
-                <figure>
-                  <img src="prometheus.png" alt="Prometheus monitoring view" width="700" height="380">
-                  <figcaption>Prometheus monitoring view.</figcaption>
-                </figure>
-                <figure>
-                  <img src="jeager.png" alt="Jaeger tracing view" width="700" height="380">
-                  <figcaption>Jaeger tracing view.</figcaption>
-                </figure>
-              </div>
-            </section>
-          </div>
-    </main>
-    <footer class="footer">
-    </footer>
-    <div class="scroll-container">
-    <div class="scroll-top">
-        <a aria-label="Scroll up" href="#top">
-        <span aria-hidden="true" class="icon icon--top">&#8593;</span>
-        </a>
+<body class="light portfolio-page" id="top">
+  <a class="portfolio-skip" href="#main">Skip to content</a>
+  <header class="portfolio-header">
+    <div class="portfolio-header-inner">
+      <a class="portfolio-brand" href="https://preespp.github.io/">Pree Simphliphan</a>
+      <nav class="portfolio-nav" aria-label="Main navigation">
+        <a href="../../index.html">All Projects</a>
+        <a href="../../mechanical-design/">CAD</a>
+        <button type="button" class="portfolio-theme" aria-label="toggle theme" aria-pressed="false">
+          <span id="btn-theme" aria-hidden="true">☾</span>
+        </button>
+      </nav>
     </div>
+  </header>
+  <main id="main">
+    <p class="case-back"><a class="text-link" href="../../index.html">Back to All Projects</a></p>
+    <div class="case-lead">
+      <div>
+        <p class="portfolio-label">Open-source research with IBM mentorship</p>
+        <h1>ITBench Site Reliability Scenarios</h1>
+        <p class="case-summary">I developed failure scenarios for evaluating site reliability workflows across Kubernetes-deployed microservices.</p>
+        <dl class="case-meta">
+          <div><dt>Dates</dt><dd>Fall 2025</dd></div>
+        </dl>
+      </div>
+      <figure class="case-figure">
+        <img src="itbench.png" alt="ITBench project graphic" />
+        <figcaption>The ITBench project graphic.</figcaption>
+      </figure>
     </div>
-    <script src="../../script.js"></script>
+    <section class="case-section">
+      <h2>Benchmark design</h2>
+      <p>This project extended the fault mechanisms used in ITBench, an open-source research framework for site reliability engineering supported by IBM mentors. The goal was to model failure scenarios that resemble real cloud incidents so distributed systems can be benchmarked under more realistic stress conditions.</p>
+      <p>I worked on fault injection across Kubernetes-deployed microservices running on a remote AWS cluster. The project gave me hands-on experience with cloud-native tooling, observability pipelines, and the practical side of designing failures that expose resilience weaknesses.</p>
+    </section>
+    <section class="case-section">
+      <h2>Fault scenarios and observability</h2>
+      <ul>
+        <li>Implemented fault injection mechanisms inspired by incidents from AWS, GCP, Azure, and IBM Cloud.</li>
+        <li>Developed application-level, container-level, and multi-service coordination fault scenarios in Kubernetes-based microservices.</li>
+        <li>Worked with Docker, Kubernetes, Prometheus, Jaeger, OpenTelemetry, Chaos Mesh, YAML, and Ansible playbooks.</li>
+        <li>Contributed through Agile sprint planning, Git workflows, and peer code reviews.</li>
+      </ul>
+      <details>
+        <summary>Skills and tools</summary>
+        <ul>
+          <li>Cloud-native fault injection and resilience testing.</li>
+          <li>Kubernetes deployment patterns and microservice observability.</li>
+          <li>Infrastructure automation with YAML and Ansible.</li>
+          <li>Research collaboration with industry mentors.</li>
+        </ul>
+      </details>
+    </section>
+    <section class="case-section">
+      <h2>Monitoring and tracing</h2>
+      <div class="evidence-grid">
+        <figure class="case-figure">
+          <img src="prometheus.png" alt="Prometheus monitoring view" loading="lazy" decoding="async" />
+          <figcaption>Prometheus monitoring view.</figcaption>
+        </figure>
+        <figure class="case-figure">
+          <img src="jeager.png" alt="Jaeger tracing view" loading="lazy" decoding="async" />
+          <figcaption>Jaeger tracing view.</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="case-section">
+      <h2>Project resources</h2>
+      <ul class="case-links">
+        <li><a class="text-link" href="https://github.com/itbench-hub/ITBench-Scenarios">GitHub</a></li>
+        <li><a class="text-link" href="https://github.com/EC528-Fall-2025/XFault-ITBench">Project Demo Repo</a></li>
+      </ul>
+    </section>
+  </main>
+  <footer class="portfolio-footer">
+    <a class="text-link" href="https://preespp.github.io/">Portfolio home</a>
+    <a class="text-link" href="#top">Back to top</a>
+  </footer>
 </body>
 </html>

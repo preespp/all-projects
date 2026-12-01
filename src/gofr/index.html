@@ -1,175 +1,101 @@
 <!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>GOFR: Autonomous Grocery Robot (SICK $10K Finalist) | Pree Simphliphan</title>
-    <meta name="description" content="Senior capstone: an autonomous grocery-fulfillment robot with ROS2 behavior-tree autonomy, MoveIt2 arm control, ESP32 sensing, and a Vue.js/Node.js/PostgreSQL ordering platform. SICK $10K Challenge 2025-26 finalist." />
-    <link rel="canonical" href="https://preespp.github.io/all-projects/src/gofr/index.html" />
-    <meta property="og:type" content="article" />
-    <meta property="og:url" content="https://preespp.github.io/all-projects/src/gofr/index.html" />
-    <meta property="og:title" content="GOFR: Autonomous Grocery Robot (SICK $10K Finalist) | Pree Simphliphan" />
-    <meta property="og:description" content="Senior capstone: an autonomous grocery-fulfillment robot with ROS2 behavior-tree autonomy, MoveIt2 arm control, ESP32 sensing, and a Vue.js/Node.js/PostgreSQL ordering platform. SICK $10K Challenge 2025-26 finalist." />
-    <meta property="og:image" content="https://preespp.github.io/all-projects/src/gofr/gofr.png" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-    href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap"
-    rel="stylesheet"
-    />
-    <link rel="stylesheet" href="../../styles.css" />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>GOFR · Autonomous Grocery Robot | Pree Simphliphan</title>
+  <meta name="description" content="Our six-person capstone team built an autonomous grocery robot. I led integration across sensing, autonomy, and manipulation and developed control and calibration for its ViperX 300S arm." />
+  <link rel="canonical" href="https://preespp.github.io/all-projects/src/gofr/" />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://preespp.github.io/all-projects/src/gofr/" />
+  <meta property="og:title" content="GOFR · Autonomous Grocery Robot | Pree Simphliphan" />
+  <meta property="og:description" content="Our six-person capstone team built an autonomous grocery robot. I led integration across sensing, autonomy, and manipulation and developed control and calibration for its ViperX 300S arm." />
+  <meta property="og:image" content="https://preespp.github.io/all-projects/src/gofr/cover.webp" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="stylesheet" href="../../styles.css" />
+  <link rel="stylesheet" href="../../portfolio.css" />
+  <script src="../../script.js" defer></script>
 </head>
-<body class="light" id="top">
-    <header class="header center">
-        <h3>
-          <a href="https://preespp.github.io" class="link">Pree Simphliphan</a>
-        </h3>
-        <nav class="nav center">
-          <ul class="nav__list center">
-            <li class="nav__list-item">
-              <a class="link link--nav" href="../../index.html">All Projects</a>
-            </li>
-          </ul>
-          <button type="button" aria-label="toggle theme" class="btn btn--icon">
-            <span aria-hidden="true" id="btn-theme" class="icon icon--theme">&#9789;</span>
-          </button>
-          <button type="button" aria-label="toggle navigation" class="btn btn--icon nav__hamburger">
-           <span aria-hidden="true" id="btn-hamburger" class="icon icon--menu">&#9776;</span>
-          </button>
-        </nav>
-      </header>
-    <main>
-          <div class="subpage-back">
-            <a href="../../index.html" class="btn btn--outline">Back to All Projects</a>
-          </div>
-          <div class="about center">
-            <h1 class="center">GOFR</h1>
-            <h1 class="center">Grocery Operational Fulfillment Robot</h1>
-            <h4 class="about__role center">Senior Design Project, Sep 2025 - May 2026</h4>
-          </div>
-          <div class="project-detail">
-            <section class="detail-card">
-              <h2>Project Description</h2>
-              <p>GOFR is a MechE x ECE senior design capstone project focused on building an autonomous grocery robot that can support both employee stocking and customer shopping. Our team developed a full robotic system with a mobile base, robotic arm, sensors, cameras, and AI-assisted software so the robot could navigate store environments, identify tasks, and coordinate manipulation with high-level decision making.</p>
-              <p>What made this project especially exciting was that it combined robotics, embedded systems, full-stack software, and early commercialization thinking in one system. Beyond building the robot itself, we also designed an online ordering and store management platform, connected web-based orders to robotic task execution, and thought carefully about how the system could scale toward future multi-robot fleet management.</p>
-            </section>
-            <section class="detail-card">
-              <h2>My Responsibilities</h2>
-              <ul class="detail-list">
-                <li>Designed the system architecture and Behavior-Tree-driven task management for high-level autonomy across navigation, perception, manipulation, and recovery behaviors in ROS2.</li>
-                <li>Performed system integration across perception, sensor, and actuator modules, including real-time collision detection using ultrasonic sensor data over I2C with ESP32.</li>
-                <li>Designed the ultrasonic sensor holder and ESP32 holder as part of the robot hardware integration.</li>
-                <li>Developed open-loop control and hand-eye calibration for the ViperX 300S robotic arm in MoveIt2 and RViz.</li>
-                <li>Designed and developed a full-stack online ordering and store management application in Vue.js with Gemini API integration for assistive features and multilingual support.</li>
-                <li>Architected the application to be extensible for future multi-robot fleet management integration.</li>
-                <li>Designed a PostgreSQL database to manage and efficiently query product inventory across applications.</li>
-                <li>Developed Node.js REST APIs to connect online grocery orders to robotic task execution.</li>
-                <li>Led Agile development with Jira and GitHub while coordinating prototyping, design, and integration in a team of six.</li>
-                <li>Performed market research and developed an initial-stage commercialization revenue model.</li>
-                <li>Prepared scripts and edited promotional videos for the project.</li>
-              </ul>
-            </section>
-            <section class="detail-card">
-              <h2>Skills I Learned</h2>
-              <ul class="detail-list">
-                <li>System architecture for robotics projects that span perception, planning, manipulation, embedded sensing, and web applications.</li>
-                <li>Behavior Tree design, ROS2 services and actions, and cross-module robotics integration.</li>
-                <li>Robotic arm calibration, MoveIt2 workflows, and practical hand-eye coordination setup.</li>
-                <li>Full-stack application design with Vue.js, Node.js, PostgreSQL, and LLM-assisted features.</li>
-                <li>Agile teamwork, technical leadership, and commercialization-minded engineering.</li>
-              </ul>
-            </section>
-            <section class="detail-card">
-              <h2>Awards</h2>
-              <ul class="detail-list">
-                <li>SICK $10K 2025-26 Challenge finalist.</li>
-                <li>Accepted to the Capstone Design Conference 2026 at Texas A&amp;M University.</li>
-              </ul>
-            </section>
-            <section class="detail-card">
-              <h2>Project Links</h2>
-              <div class="detail-links">
-                <a href="https://gofr-2026.github.io/">
-                  <span class="btn btn--outline">Website</span>
-                </a>
-                <a href="https://github.com/preespp/EC463_Team_21_Grocery_Robot">
-                  <span class="btn btn--outline">GitHub</span>
-                </a>
-                <a href="https://www.youtube.com/watch?v=yoCo3-0eruo">
-                  <span class="btn btn--outline">Demo Video</span>
-                </a>
-                <a href="https://sites.google.com/tamu.edu/capstone26/home">
-                  <span class="btn btn--outline">Conference Website</span>
-                </a>
-                <a href="https://www.linkedin.com/feed/update/urn:li:activity:7468492245810229249/">
-                  <span class="btn btn--outline">BU ECE Newsletter</span>
-                </a>
-                <a href="BU_GOFR_Grocery_Operations_Fulfillment_Robot.pdf">
-                  <span class="btn btn--outline">Project PDF</span>
-                </a>
-              </div>
-            </section>
-            <section class="detail-card">
-              <h2>Photos</h2>
-              <div class="photo-grid">
-                <figure>
-                  <img src="gofr.png" alt="GOFR project" width="700" height="380">
-                  <figcaption>GOFR project preview.</figcaption>
-                </figure>
-                <figure>
-                  <img src="prototype.JPG" alt="GOFR prototype" height="450">
-                  <figcaption>Early GOFR prototype.</figcaption>
-                </figure>
-                <figure>
-                  <img src="testing_system_integration.JPG" alt="GOFR system integration testing" height="450">
-                  <figcaption>Testing full system integration.</figcaption>
-                </figure>
-                <figure>
-                  <img src="touchscreen_app_testing.JPG" alt="GOFR touchscreen app testing" height="450">
-                  <figcaption>Testing the touchscreen ordering application.</figcaption>
-                </figure>
-                <figure>
-                  <img src="ultrasonic_teststand.JPG" alt="GOFR ultrasonic test stand" height="450">
-                  <figcaption>Ultrasonic sensing test stand.</figcaption>
-                </figure>
-                <figure>
-                  <img src="Open_Loop_With_Moveit2.JPG" alt="GOFR MoveIt2 open loop control" height="450">
-                  <figcaption>Open-loop robotic arm control in MoveIt2.</figcaption>
-                </figure>
-                <figure>
-                  <img src="Made_error_in_gazebo.JPG" alt="GOFR gazebo testing" height="450">
-                  <figcaption>Gazebo testing during development.</figcaption>
-                </figure>
-                <figure>
-                  <img src="QAQCJetson.JPG" alt="GOFR Jetson QAQC" height="450">
-                  <figcaption>Jetson QA and QC work.</figcaption>
-                </figure>
-                <figure>
-                  <img src="premier_pro_editing.JPG" alt="GOFR promotional video editing" height="450">
-                  <figcaption>Editing promotional video materials.</figcaption>
-                </figure>
-                <figure>
-                  <img src="conference1.JPG" alt="GOFR at the Capstone Design Conference" height="450">
-                  <figcaption>At the Capstone Design Conference 2026 (Texas A&amp;M University).</figcaption>
-                </figure>
-                <figure>
-                  <img src="postrer_present.JPG" alt="Presenting the GOFR poster at the conference" height="450">
-                  <figcaption>Presenting our poster at the conference.</figcaption>
-                </figure>
-              </div>
-            </section>
-          </div>
-    </main>
-    <footer class="footer">
-    </footer>
-    <div class="scroll-container">
-    <div class="scroll-top">
-        <a aria-label="Scroll up" href="#top">
-        <span aria-hidden="true" class="icon icon--top">&#8593;</span>
-        </a>
+<body class="light portfolio-page" id="top">
+  <a class="portfolio-skip" href="#main">Skip to content</a>
+  <header class="portfolio-header">
+    <div class="portfolio-header-inner">
+      <a class="portfolio-brand" href="https://preespp.github.io/">Pree Simphliphan</a>
+      <nav class="portfolio-nav" aria-label="Main navigation">
+        <a href="../../index.html">All Projects</a>
+        <a href="../../mechanical-design/">Mechanical Design</a>
+        <button type="button" class="portfolio-theme" aria-label="toggle theme" aria-pressed="false">
+          <span id="btn-theme" aria-hidden="true">☾</span>
+        </button>
+      </nav>
     </div>
+  </header>
+  <main id="main">
+    <p class="case-back"><a class="text-link" href="../../index.html">Back to All Projects</a></p>
+    <div class="case-lead">
+      <div>
+        <p class="portfolio-label">SICK $10K Challenge finalist</p>
+        <h1>GOFR · Autonomous Grocery Robot</h1>
+        <p class="case-summary">Our six-person capstone team built an autonomous grocery robot. I led integration across sensing, autonomy, and manipulation and developed control and calibration for its ViperX 300S arm.</p>
+        <dl class="case-meta">
+          <div><dt>Role</dt><dd>Robotics Integration Engineer Lead</dd></div>
+          <div><dt>Dates</dt><dd>Sep 2025–May 2026</dd></div>
+          <div><dt>Team</dt><dd>Six-person mechanical and electrical/computer engineering capstone team</dd></div>
+        </dl>
+      </div>
+      <figure class="case-figure">
+        <img src="cover.webp" alt="GOFR mobile platform with a robotic arm" />
+        <figcaption>GOFR project overview.</figcaption>
+      </figure>
     </div>
-    <script src="../../script.js"></script>
+    <section class="case-section">
+      <h2>Design goal</h2>
+      <p>The robot needed to coordinate a mobile base, perception, and an arm for grocery stocking and customer orders. I defined ROS 2 interfaces and four behavior-tree workflows that coordinated navigation, perception, manipulation, and recovery.</p>
+    </section>
+    <section class="case-section">
+      <h2>Arm control and calibration</h2>
+      <p>I developed open-loop arm control and hand–eye calibration for the ViperX 300S. I used MoveIt 2 and RViz to work with the arm model, check motion commands, and integrate the arm into the robot’s task flow.</p>
+      <div class="evidence-grid">
+        <figure class="case-figure">
+        <img src="Open_Loop_With_Moveit2.JPG" alt="ViperX arm and the MoveIt 2 interface" loading="lazy" />
+        <figcaption>MoveIt 2 setup used to develop open-loop arm control.</figcaption>
+      </figure>
+      </div>
+    </section>
+    <section class="case-section" id="collision-sensing">
+      <h2>Collision sensing</h2>
+      <p>I designed holders for the ultrasonic sensor and the ESP32 controller. I integrated the ultrasonic measurements over I²C so the robot could use them for collision detection.</p>
+      <p>The test stand let us exercise the sensing hardware during integration. Our team also tested the combined robot and demonstrated the capstone prototype.</p>
+      <div class="evidence-grid">
+        <figure class="case-figure">
+        <img src="ultrasonic_teststand.JPG" alt="Ultrasonic sensing hardware on a test stand" loading="lazy" />
+        <figcaption>Bench setup for the ultrasonic collision-sensing subsystem.</figcaption>
+      </figure>
+        <figure class="case-figure">
+        <img src="testing_system_integration.JPG" alt="Team member working on system integration beside the robot" loading="lazy" />
+        <figcaption>GOFR integration testing in the lab.</figcaption>
+      </figure>
+      </div>
+    </section>
+    <section class="case-section">
+      <h2>Ordering interface and outcome</h2>
+      <p>I also built the interface that submitted customer orders as robot tasks. The team was a SICK $10K Challenge finalist and presented the project at the 2026 Capstone Design Conference.</p>
+    </section>
+    <section class="case-section">
+      <h2>Project resources</h2>
+      <ul class="case-links">
+        <li><a class="text-link" href="https://gofr-2026.github.io/">Website</a></li>
+        <li><a class="text-link" href="https://github.com/preespp/EC463_Team_21_Grocery_Robot">GitHub</a></li>
+        <li><a class="text-link" href="https://www.youtube.com/watch?v=yoCo3-0eruo">Demo Video</a></li>
+        <li><a class="text-link" href="https://sites.google.com/tamu.edu/capstone26/home">Conference Website</a></li>
+        <li><a class="text-link" href="https://www.linkedin.com/feed/update/urn:li:activity:7468492245810229249/">BU ECE Newsletter</a></li>
+        <li><a class="text-link" href="BU_GOFR_Grocery_Operations_Fulfillment_Robot.pdf">Project PDF</a></li>
+      </ul>
+    </section>
+  </main>
+  <footer class="portfolio-footer">
+    <a class="text-link" href="https://preespp.github.io/">Portfolio home</a>
+    <a class="text-link" href="#top">Back to top</a>
+  </footer>
 </body>
 </html>

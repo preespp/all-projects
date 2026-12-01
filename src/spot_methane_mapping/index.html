@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Autonomous Methane Mapping with Boston Dynamics Spot | Pree Simphliphan</title>
+  <meta name="description" content="I integrated Spot SDK control and waypoint workflows and configured Emlid RTK GPS for field hardware testing on a five-person team." />
+  <link rel="canonical" href="https://preespp.github.io/all-projects/src/spot_methane_mapping/" />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://preespp.github.io/all-projects/src/spot_methane_mapping/" />
+  <meta property="og:title" content="Autonomous Methane Mapping with Boston Dynamics Spot | Pree Simphliphan" />
+  <meta property="og:description" content="I integrated Spot SDK control and waypoint workflows and configured Emlid RTK GPS for field hardware testing on a five-person team." />
+  <meta property="og:image" content="https://preespp.github.io/all-projects/src/spot_methane_mapping/cover.webp" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="stylesheet" href="../../styles.css" />
+  <link rel="stylesheet" href="../../portfolio.css" />
+  <script src="../../script.js" defer></script>
+</head>
+<body class="light portfolio-page" id="top">
+  <a class="portfolio-skip" href="#main">Skip to content</a>
+  <header class="portfolio-header">
+    <div class="portfolio-header-inner">
+      <a class="portfolio-brand" href="https://preespp.github.io/">Pree Simphliphan</a>
+      <nav class="portfolio-nav" aria-label="Main navigation">
+        <a href="../../index.html">All Projects</a>
+        <a href="../../mechanical-design/">Mechanical Design</a>
+        <button type="button" class="portfolio-theme" aria-label="toggle theme" aria-pressed="false">
+          <span id="btn-theme" aria-hidden="true">☾</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <p class="case-back"><a class="text-link" href="../../index.html">Back to All Projects</a></p>
+    <div class="case-lead">
+      <div>
+        <p class="portfolio-label">UC Berkeley M.Eng. capstone · In progress</p>
+        <h1>Autonomous Methane Mapping with Boston Dynamics Spot</h1>
+        <p class="case-summary">I integrated Spot SDK control and waypoint workflows and configured Emlid RTK GPS for field hardware testing on a five-person team.</p>
+        <dl class="case-meta">
+          <div><dt>Role</dt><dd>Robotics Systems Engineer</dd></div>
+          <div><dt>Dates</dt><dd>Sep 2026–May 2027 (expected)</dd></div>
+          <div><dt>Team</dt><dd>Five people</dd></div>
+        </dl>
+      </div>
+      <figure class="case-figure">
+        <img src="cover.webp" alt="Emlid Reach RS2+ rover receiver mounted above Boston Dynamics Spot’s payload rails" />
+        <figcaption>The Reach RS2+ rover receiver on Spot’s payload mount.</figcaption>
+      </figure>
+    </div>
+    <section class="case-section">
+      <h2>Survey goal</h2>
+      <p>The capstone uses a Boston Dynamics Spot quadruped as a platform for autonomous methane surveys. The goal is to associate methane observations with survey locations so they can be mapped.</p>
+    </section>
+    <section class="case-section">
+      <h2>Robot and localization integration</h2>
+      <p>I integrated the Spot SDK for robot control, waypoint navigation, and autonomous survey workflows. I also configured the Emlid RTK GPS localization equipment used in field testing.</p>
+      <div class="evidence-grid">
+        <figure class="case-figure">
+          <img src="spot-platform.webp" alt="Boston Dynamics Spot standing in the lab before the GPS payload is attached" loading="lazy" decoding="async" />
+          <figcaption>Spot in the workshop before the GPS payload was mounted.</figcaption>
+        </figure>
+        <figure class="case-figure">
+          <img src="rtk-base.webp" alt="Reach RS2+ receiver labeled BASE in its carrying case" loading="lazy" decoding="async" />
+          <figcaption>The separate RTK base receiver provides corrections to the rover receiver on Spot.</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="case-section">
+      <h2>Mission planning and field testing</h2>
+      <p>The browser-based mission planner lets an operator draw a survey boundary and exclusion zones, generate waypoints, and monitor robot status. I took part in field tests of waypoint navigation and GPS localization with the capstone team.</p>
+      <div class="evidence-grid">
+        <figure class="case-figure">
+          <img src="mission-ui-bench.webp" alt="The Spot mission planner open on a laptop beside the lab computer" loading="lazy" decoding="async" />
+          <figcaption>Bench testing the waypoint planner and operator controls.</figcaption>
+        </figure>
+        <figure class="case-figure">
+          <img src="mission-ui-field.webp" alt="Outdoor laptop showing numbered waypoints, a survey boundary, and red exclusion areas on the Spot planner map" loading="lazy" decoding="async" />
+          <figcaption>A field-test route at UC Berkeley with four numbered waypoints and marked exclusion areas.</figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+  <footer class="portfolio-footer">
+    <a class="text-link" href="https://preespp.github.io/">Portfolio home</a>
+    <a class="text-link" href="#top">Back to top</a>
+  </footer>
+</body>
+</html>

@@ -1,100 +1,83 @@
 <!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Connect Four in Python — My First Program | Pree Simphliphan</title>
-    <meta name="description" content="The first program I ever wrote: Connect Four in Python, with and without a Pygame GUI." />
-    <link rel="canonical" href="https://preespp.github.io/all-projects/src/connectfour_game/index.html" />
-    <meta property="og:type" content="article" />
-    <meta property="og:url" content="https://preespp.github.io/all-projects/src/connectfour_game/index.html" />
-    <meta property="og:title" content="Connect Four in Python — My First Program | Pree Simphliphan" />
-    <meta property="og:description" content="The first program I ever wrote: Connect Four in Python, with and without a Pygame GUI." />
-    <meta property="og:image" content="https://preespp.github.io/all-projects/src/connectfour_game/Connect4.png" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-    href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap"
-    rel="stylesheet"
-    />
-    <link rel="stylesheet" href="../../styles.css" />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Connect Four | Pree Simphliphan</title>
+  <meta name="description" content="I built a terminal version of Connect Four in Python, then expanded it into an interactive Pygame version." />
+  <link rel="canonical" href="https://preespp.github.io/all-projects/src/connectfour_game/" />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://preespp.github.io/all-projects/src/connectfour_game/" />
+  <meta property="og:title" content="Connect Four | Pree Simphliphan" />
+  <meta property="og:description" content="I built a terminal version of Connect Four in Python, then expanded it into an interactive Pygame version." />
+  <meta property="og:image" content="https://preespp.github.io/all-projects/src/connectfour_game/Connect4GUI.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="stylesheet" href="../../styles.css" />
+  <link rel="stylesheet" href="../../portfolio.css" />
+  <script src="../../script.js" defer></script>
 </head>
-<body class="light" id="top">
-    <header class="header center">
-        <h3>
-          <a href="https://preespp.github.io" class="link">Pree Simphliphan</a>
-        </h3>
-        <nav class="nav center">
-          <ul class="nav__list center">
-            <li class="nav__list-item">
-              <a class="link link--nav" href="../../index.html">All Projects</a>
-            </li>
-          </ul>
-          <button type="button" aria-label="toggle theme" class="btn btn--icon">
-            <span aria-hidden="true" id="btn-theme" class="icon icon--theme">&#9789;</span>
-          </button>
-          <button type="button" aria-label="toggle navigation" class="btn btn--icon nav__hamburger">
-           <span aria-hidden="true" id="btn-hamburger" class="icon icon--menu">&#9776;</span>
-          </button>
-        </nav>
-      </header>
-    <main>
-          <div class="subpage-back">
-            <a href="../../index.html" class="btn btn--outline">Back to All Projects</a>
-          </div>
-          <div class="about center">
-            <h1 class="center">ConnectFour Game</h1>
-            <h4 class="about__role center">Fall 2022</h4>
-          </div>
-          <div class="project-detail">
-            <section class="detail-card">
-              <h2>Project Description</h2>
-              <p>ConnectFour was one of my earliest programming projects and one of my first experiences building a complete software application. I first created a console-based version and then expanded it into an interactive GUI using Pygame.</p>
-            </section>
-            <section class="detail-card">
-              <h2>My Responsibilities</h2>
-              <ul class="detail-list">
-                <li>Programmed an initial Connect Four prototype in Python with terminal-based output.</li>
-                <li>Developed the final version in Python using Pygame for interactive windowed gameplay.</li>
-              </ul>
-            </section>
-            <section class="detail-card">
-              <h2>Skills I Learned</h2>
-              <ul class="detail-list">
-                <li>Game logic and turn-based state management.</li>
-                <li>Python fundamentals and GUI development with Pygame.</li>
-                <li>Iterating from a simple prototype to a more polished application.</li>
-              </ul>
-            </section>
-            <section class="detail-card">
-              <h2>Project Links</h2>
-              <p>No public GitHub repository is linked for this project yet.</p>
-            </section>
-            <section class="detail-card">
-              <h2>Photos</h2>
-              <div class="photo-grid">
-                <figure>
-                  <img src="Connect4.png" alt="connect four game" width="620" height="360">
-                  <figcaption>ConnectFour game screen.</figcaption>
-                </figure>
-                <figure>
-                  <img src="Connect4GUI.png" alt="connect four gui" width="620" height="360">
-                  <figcaption>GUI version of the game.</figcaption>
-                </figure>
-              </div>
-            </section>
-          </div>
-    </main>
-    <footer class="footer">
-    </footer>
-    <div class="scroll-container">
-    <div class="scroll-top">
-        <a aria-label="Scroll up" href="#top">
-        <span aria-hidden="true" class="icon icon--top">&#8593;</span>
-        </a>
+<body class="light portfolio-page" id="top">
+  <a class="portfolio-skip" href="#main">Skip to content</a>
+  <header class="portfolio-header">
+    <div class="portfolio-header-inner">
+      <a class="portfolio-brand" href="https://preespp.github.io/">Pree Simphliphan</a>
+      <nav class="portfolio-nav" aria-label="Main navigation">
+        <a href="../../index.html">All Projects</a>
+        <a href="../../mechanical-design/">CAD</a>
+        <button type="button" class="portfolio-theme" aria-label="toggle theme" aria-pressed="false">
+          <span id="btn-theme" aria-hidden="true">☾</span>
+        </button>
+      </nav>
     </div>
+  </header>
+  <main id="main">
+    <p class="case-back"><a class="text-link" href="../../index.html">Back to All Projects</a></p>
+    <div class="case-lead">
+      <div>
+        <p class="portfolio-label">Python and Pygame project</p>
+        <h1>Connect Four</h1>
+        <p class="case-summary">I built a terminal version of Connect Four in Python, then expanded it into an interactive Pygame version.</p>
+        <dl class="case-meta">
+          <div><dt>Dates</dt><dd>Fall 2022</dd></div>
+        </dl>
+      </div>
+      <figure class="case-figure">
+        <img src="Connect4GUI.png" alt="Connect Four game interface" />
+        <figcaption>The final version of the game in a Pygame window.</figcaption>
+      </figure>
     </div>
-    <script src="../../script.js"></script>
+    <section class="case-section">
+      <h2>From terminal to GUI</h2>
+      <p>ConnectFour was one of my earliest programming projects and one of my first experiences building a complete software application. I first created a console-based version and then expanded it into an interactive GUI using Pygame.</p>
+    </section>
+    <section class="case-section">
+      <h2>Game implementation</h2>
+      <ul>
+        <li>Programmed an initial Connect Four prototype in Python with terminal-based output.</li>
+        <li>Developed the final version in Python using Pygame for interactive windowed gameplay.</li>
+      </ul>
+      <details>
+        <summary>Skills and tools</summary>
+        <ul>
+          <li>Game logic and turn-based state management.</li>
+          <li>Python fundamentals and GUI development with Pygame.</li>
+          <li>Iterating from a simple prototype to a more polished application.</li>
+        </ul>
+      </details>
+    </section>
+    <section class="case-section">
+      <h2>Terminal prototype</h2>
+      <div class="evidence-grid">
+        <figure class="case-figure">
+          <img src="Connect4.png" alt="connect four game" loading="lazy" decoding="async" />
+          <figcaption>ConnectFour game screen.</figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+  <footer class="portfolio-footer">
+    <a class="text-link" href="https://preespp.github.io/">Portfolio home</a>
+    <a class="text-link" href="#top">Back to top</a>
+  </footer>
 </body>
 </html>

@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Connected Autonomous Vehicle Coordination | Pree Simphliphan</title>
+  <meta name="description" content="I developed Python and ROS feedback-control software and tested how coordinated vehicles handled intersections and merges." />
+  <link rel="canonical" href="https://preespp.github.io/all-projects/src/connected_vehicle_coordination/" />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://preespp.github.io/all-projects/src/connected_vehicle_coordination/" />
+  <meta property="og:title" content="Connected Autonomous Vehicle Coordination | Pree Simphliphan" />
+  <meta property="og:description" content="I developed Python and ROS feedback-control software and tested how coordinated vehicles handled intersections and merges." />
+  <meta property="og:image" content="https://preespp.github.io/all-projects/src/connected_vehicle_coordination/cover.webp" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="stylesheet" href="../../styles.css" />
+  <link rel="stylesheet" href="../../portfolio.css" />
+  <script src="../../script.js" defer></script>
+</head>
+<body class="light portfolio-page" id="top">
+  <a class="portfolio-skip" href="#main">Skip to content</a>
+  <header class="portfolio-header">
+    <div class="portfolio-header-inner">
+      <a class="portfolio-brand" href="https://preespp.github.io/">Pree Simphliphan</a>
+      <nav class="portfolio-nav" aria-label="Main navigation">
+        <a href="../../index.html">All Projects</a>
+        <a href="../../mechanical-design/">CAD</a>
+        <button type="button" class="portfolio-theme" aria-label="toggle theme" aria-pressed="false">
+          <span id="btn-theme" aria-hidden="true">☾</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <p class="case-back"><a class="text-link" href="../../index.html">Back to All Projects</a></p>
+    <div class="case-lead">
+      <div>
+        <p class="portfolio-label">Boston University · Dependable Computing Laboratory and CODES Laboratory · UROP</p>
+        <h1>Connected Autonomous Vehicle Coordination</h1>
+        <p class="case-summary">I developed Python and ROS feedback-control software and tested how coordinated vehicles handled intersections and merges.</p>
+        <dl class="case-meta">
+          <div><dt>Role</dt><dd>Robotics Researcher</dd></div>
+          <div><dt>Dates</dt><dd>Mar–Dec 2024</dd></div>
+        </dl>
+      </div>
+      <figure class="case-figure">
+        <img src="cover.webp" alt="Small research vehicle on an indoor test track marked with tape" />
+        <figcaption>Physical vehicle on the lab’s track used for coordination experiments.</figcaption>
+      </figure>
+    </div>
+    <section class="case-section">
+      <h2>Research question</h2>
+      <p>The Safe and Connected Autonomous Vehicles for Smart Cities project studied how multiple autonomous vehicles can coordinate when their paths cross or merge. I worked with the Dependable Computing and CODES laboratories on the software and experimental validation.</p>
+    </section>
+    <section class="case-section">
+      <h2>Feedback and scheduling</h2>
+      <p>I contributed Python and ROS code for vehicle control and feedback. I also unit-tested the priority queues for map zones, which the system used to schedule vehicles through shared areas.</p>
+    </section>
+    <section class="case-section">
+      <h2>Simulation and physical robot tests</h2>
+      <p>I worked with CARLA in hardware-in-the-loop experiments. On the physical track, I used OptiTrack motion capture to observe vehicle trajectories and check real-time coordination in intersection and merging scenarios.</p>
+      <div class="evidence-grid">
+        <figure class="case-figure">
+          <video controls playsinline preload="none" width="1280" height="720" poster="track-demo-poster.webp" aria-label="Multiple small research vehicles driving on the indoor test track">
+            <source src="track-demo.mp4" type="video/mp4" />
+            <a href="track-demo.mp4">Download the vehicle test video</a>
+          </video>
+          <figcaption>Multiple research vehicles driving along the taped routes on the indoor track.</figcaption>
+        </figure>
+        <figure class="case-figure">
+          <img src="multi-vehicle-track.webp" alt="Several AgileX LIMO robots and a laptop beside taped lanes and intersections" loading="lazy" decoding="async" />
+          <figcaption>The vehicle fleet and monitoring station beside the test track.</figcaption>
+        </figure>
+        <figure class="case-figure">
+          <img src="optitrack-view.webp" alt="OptiTrack display showing camera positions and tracked objects on a 3D grid" loading="lazy" decoding="async" />
+          <figcaption>OptiTrack’s view of the calibrated tracking space and vehicle poses.</figcaption>
+        </figure>
+        <figure class="case-figure">
+          <img src="lidar-scan.webp" alt="Vehicle display showing recorded LiDAR angle and distance values next to a 2D point plot" loading="lazy" decoding="async" />
+          <figcaption>A recorded LiDAR scan plotted alongside its raw angle and distance measurements.</figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+  <footer class="portfolio-footer">
+    <a class="text-link" href="https://preespp.github.io/">Portfolio home</a>
+    <a class="text-link" href="#top">Back to top</a>
+  </footer>
+</body>
+</html>
