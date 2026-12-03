@@ -39,7 +39,7 @@
         <p class="case-summary">I integrated camera perception, motor encoders, and a PID controller on a two-wheel robot. The prototype demonstrated line tracking on a taped course.</p>
         <dl class="case-meta">
           <div><dt>Role</dt><dd>Controls and hardware integration</dd></div>
-          <div><dt>Dates</dt><dd>Spring 2025</dd></div>
+          <div><dt>Dates</dt><dd>Jan 2025 - May 2025</dd></div>
         </dl>
       </div>
       <figure class="case-figure">
@@ -54,6 +54,7 @@
     <section class="case-section">
       <h2>Encoder troubleshooting and PID tuning</h2>
       <p>I used an oscilloscope to troubleshoot an encoder, then tracked the controller’s error and velocity commands during tuning. The rqt tools and dashboard exposed heading, linear speed, and angular speed while we ran the robot.</p>
+      <p>Tuning depended on the camera’s estimate of where the line was and the encoders’ report of how the wheels moved. I checked the encoder signal on the bench before interpreting changes in the controller response. On the course, the dashboard made it easier to connect tracking error to the speed and steering commands.</p>
       <div class="evidence-grid">
         <figure class="case-figure">
         <img src="oscilloscope_to_troubleshootencoder.JPG" alt="Oscilloscope used to troubleshoot a robot motor encoder" loading="lazy" />

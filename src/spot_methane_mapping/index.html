@@ -4,12 +4,12 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Autonomous Methane Mapping with Boston Dynamics Spot | Pree Simphliphan</title>
-  <meta name="description" content="I integrated Spot SDK control and waypoint workflows and configured Emlid RTK GPS for field hardware testing on a five-person team." />
+  <meta name="description" content="I integrated Spot waypoint control, RTK GNSS, and a Raspberry Pi communications relay for a UC Berkeley methane mapping capstone." />
   <link rel="canonical" href="https://preespp.github.io/all-projects/src/spot_methane_mapping/" />
   <meta property="og:type" content="article" />
   <meta property="og:url" content="https://preespp.github.io/all-projects/src/spot_methane_mapping/" />
   <meta property="og:title" content="Autonomous Methane Mapping with Boston Dynamics Spot | Pree Simphliphan" />
-  <meta property="og:description" content="I integrated Spot SDK control and waypoint workflows and configured Emlid RTK GPS for field hardware testing on a five-person team." />
+  <meta property="og:description" content="I integrated Spot waypoint control, RTK GNSS, and a Raspberry Pi communications relay for a UC Berkeley methane mapping capstone." />
   <meta property="og:image" content="https://preespp.github.io/all-projects/src/spot_methane_mapping/cover.webp" />
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="stylesheet" href="../../styles.css" />
@@ -36,7 +36,7 @@
       <div>
         <p class="portfolio-label">UC Berkeley M.Eng. capstone · In progress</p>
         <h1>Autonomous Methane Mapping with Boston Dynamics Spot</h1>
-        <p class="case-summary">I integrated Spot SDK control and waypoint workflows and configured Emlid RTK GPS for field hardware testing on a five-person team.</p>
+        <p class="case-summary">I integrated Spot SDK waypoint control, configured Emlid RTK GNSS for field testing, and used a Raspberry Pi to extend communications between Spot and the operator’s base station.</p>
         <dl class="case-meta">
           <div><dt>Role</dt><dd>Robotics Systems Engineer</dd></div>
           <div><dt>Dates</dt><dd>Sep 2026–May 2027 (expected)</dd></div>
@@ -50,11 +50,12 @@
     </div>
     <section class="case-section">
       <h2>Survey goal</h2>
-      <p>The capstone uses a Boston Dynamics Spot quadruped as a platform for autonomous methane surveys. The goal is to associate methane observations with survey locations so they can be mapped.</p>
+      <p>The capstone uses Boston Dynamics Spot to survey landfill surfaces. Field crews need to return to locations where methane readings were elevated and measure them again. The system is designed to record methane concentrations alongside coordinates and timestamps so the team can map a hotspot and plan a repeat visit.</p>
     </section>
     <section class="case-section">
       <h2>Robot and localization integration</h2>
       <p>I integrated the Spot SDK for robot control, waypoint navigation, and autonomous survey workflows. I also configured the Emlid RTK GPS localization equipment used in field testing.</p>
+      <p>Survey points are defined in GPS coordinates, while Spot executes motion in its local odometry frame. The navigation workflow converts between those frames so a point selected on the survey map can become a robot waypoint. The RTK base receiver supplies corrections to the receiver mounted on Spot.</p>
       <div class="evidence-grid">
         <figure class="case-figure">
           <img src="spot-platform.webp" alt="Boston Dynamics Spot standing in the lab before the GPS payload is attached" loading="lazy" decoding="async" />
@@ -66,9 +67,14 @@
         </figure>
       </div>
     </section>
+    <section class="case-section" id="field-communications">
+      <h2>Field communications</h2>
+      <p>I used a Raspberry Pi as a communications relay between Spot and the operator’s base station to extend the range of their link. The operator uses that link to send commands and monitor robot status as Spot moves through the survey area.</p>
+    </section>
     <section class="case-section">
       <h2>Mission planning and field testing</h2>
       <p>The browser-based mission planner lets an operator draw a survey boundary and exclusion zones, generate waypoints, and monitor robot status. I took part in field tests of waypoint navigation and GPS localization with the capstone team.</p>
+      <p>The planning prototype used terrain-aware A* to connect generated waypoints around exclusion zones. Waypoint placement and visit order were handled in separate steps, which could produce backtracking or a long return leg. Field tests demonstrated navigation to predefined GPS waypoints. Validating a complete autonomous methane survey remains a project goal.</p>
       <div class="evidence-grid">
         <figure class="case-figure">
           <img src="mission-ui-bench.webp" alt="The Spot mission planner open on a laptop beside the lab computer" loading="lazy" decoding="async" />
@@ -77,6 +83,15 @@
         <figure class="case-figure">
           <img src="mission-ui-field.webp" alt="Outdoor laptop showing numbered waypoints, a survey boundary, and red exclusion areas on the Spot planner map" loading="lazy" decoding="async" />
           <figcaption>A field-test route at UC Berkeley with four numbered waypoints and marked exclusion areas.</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="case-section" id="geosymposium-poster">
+      <h2>2026 UC Berkeley GeoSymposium Poster</h2>
+      <div class="evidence-grid">
+        <figure class="case-figure">
+          <img src="2026-geosymposium-poster.webp" alt="Team 148 research poster on autonomous methane detection using Boston Dynamics Spot" width="1080" height="1440" loading="lazy" decoding="async" />
+          <figcaption>Team 148’s poster documents the system architecture, preliminary navigation tests, and planned field validation. <a class="text-link" href="2026-geosymposium-poster.pdf">View full poster (PDF)</a></figcaption>
         </figure>
       </div>
     </section>

@@ -38,7 +38,7 @@
         <h1>Distributed E-Voting System</h1>
         <p class="case-summary">I built an electronic voting prototype with NFC fobs, infrared communication, and coordinator failover.</p>
         <dl class="case-meta">
-          <div><dt>Dates</dt><dd>Fall 2024</dd></div>
+          <div><dt>Dates</dt><dd>Oct 2024</dd></div>
         </dl>
       </div>
       <figure class="case-figure">
@@ -49,6 +49,7 @@
     <section class="case-section">
       <h2>Vote transmission and coordinator failover</h2>
       <p>This project explored distributed system behavior through an electronic voting system that used NFC-enabled fobs and IR communication for vote transmission. The design emphasized resilience by handling coordinator failure and preserving system continuity.</p>
+      <p>I separated the fob interaction, vote transport, and tallying into distinct parts of the design. NFC was used at the fobs, infrared carried vote messages, and the Raspberry Pi hosted the tally and dashboard. The Bully election algorithm gave the devices a way to choose a coordinator when the current one failed.</p>
       <ul>
         <li>Designed an electronic voting system using NFC-enabled fob devices and IR communication.</li>
         <li>Implemented the Bully algorithm for coordinator election.</li>

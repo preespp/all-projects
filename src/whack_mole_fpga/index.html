@@ -53,6 +53,7 @@
     </section>
     <section class="case-section">
       <h2>Verilog logic and hardware interfaces</h2>
+      <p>I broke the game into logic for state transitions, timing, display, and input. That let the 30-second timer signal the end of a round while VGA drew the current game state. Debouncing the mouse input made the click events easier to handle consistently in the game logic.</p>
       <ul>
         <li>Designed the system architecture, including requirement analysis, partitioning, and block diagrams.</li>
         <li>Implemented game stages in Verilog HDL using FSM-based logic in Vivado.</li>

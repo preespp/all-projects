@@ -38,7 +38,7 @@
         <h1>Software-Defined Networking</h1>
         <p class="case-summary">I built an OpenFlow learning switch with POX and verified packet forwarding and TCP bandwidth in Mininet.</p>
         <dl class="case-meta">
-          <div><dt>Dates</dt><dd>Fall 2024</dd></div>
+          <div><dt>Dates</dt><dd>Nov - Dec 2024</dd></div>
         </dl>
       </div>
       <figure class="case-figure">
@@ -53,6 +53,7 @@
     </section>
     <section class="case-section">
       <h2>Switch logic and benchmarking</h2>
+      <p>Learning source MAC addresses let the controller build up a map of which port reached each device. That gave it a direct forwarding decision once the destination was known. I used packet captures to check the path traffic took and a TCP benchmark to measure throughput separately.</p>
       <ul>
         <li>Emulated a TCP/IP network using Mininet and developed an SDN controller in POX.</li>
         <li>Implemented MAC address learning and dynamic port mapping to reduce unnecessary flooding.</li>

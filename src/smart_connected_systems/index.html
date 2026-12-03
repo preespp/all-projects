@@ -38,7 +38,7 @@
         <h1>Indoor Robot Navigation</h1>
         <p class="case-summary">I built ESP32 control firmware for an indoor robot and tested its motion with OptiTrack.</p>
         <dl class="case-meta">
-          <div><dt>Dates</dt><dd>Fall 2024</dd></div>
+          <div><dt>Dates</dt><dd>Nov - Dec 2024</dd></div>
         </dl>
       </div>
       <figure class="case-figure">
@@ -49,6 +49,7 @@
     <section class="case-section">
       <h2>Motion control and obstacle sensing</h2>
       <p>I used an RTOS on the ESP32 to run feedback-based navigation and wireless manual control. Ultrasonic and infrared sensors supported obstacle avoidance, while an external OptiTrack system published position data through a Node.js server over UDP.</p>
+      <p>The robot needed both a local view of nearby obstacles and a position reference for navigation. Ultrasonic and infrared readings helped with the first, while OptiTrack supplied a separate pose estimate in the lab. Displaying the estimated pose and intended waypoints together helped check how the robot followed a run.</p>
     </section>
     <section class="case-section">
       <h2>Motion-capture test</h2>

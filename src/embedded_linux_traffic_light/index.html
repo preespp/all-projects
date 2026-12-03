@@ -53,6 +53,7 @@
     </section>
     <section class="case-section">
       <h2>Kernel modules and GPIO control</h2>
+      <p>QEMU gave me a way to exercise the Linux build during bring-up. The BeagleBone Black was necessary for the hardware checks, including whether a button interrupt and the kernel’s timed behavior produced the expected LED changes. That split gave the team a way to check the software image and the physical I/O independently.</p>
       <ul>
         <li>Built a custom Linux distribution for the BeagleBone Black, including Linux kernel compilation, BusyBox configuration, and QEMU emulation.</li>
         <li>Developed Linux kernel modules for timers, asynchronous notifications, and a <code>/proc</code> interface for userspace monitoring and signaling.</li>

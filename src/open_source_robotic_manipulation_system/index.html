@@ -54,6 +54,7 @@
     <section class="case-section" id="camera-mounts">
       <h2>Camera mounts and data collection</h2>
       <p>I designed and 3D-printed camera mounts, helped calibrate the setup, and streamed the ESP32-S3 video over Wi-Fi. For training, I aligned camera frames and object detections with robot joint states so each sample described both the scene and the arm’s pose.</p>
+      <p>The camera positions gave us different views of the task. The workspace and overhead views covered the scene, while the arm-mounted view showed the gripper up close. Aligning those images and detections with the arm state was important because the policy needed to learn from observations made at the same point in a motion.</p>
       <div class="evidence-grid">
         <figure class="case-figure">
         <img src="test_setup.JPG" alt="Multi-camera manipulation setup and computers on a lab bench" loading="lazy" />
@@ -65,6 +66,7 @@
       <h2>Policy comparison and test limits</h2>
       <p>We trained and evaluated Diffusion Policy and Action Chunking Transformer (ACT) with and without YOLO-based object detections. The 50% result above applies to the vision-augmented Diffusion Policy condition.</p>
       <p>A shoulder servo failed during physical testing, so the primary quantitative evaluation moved to Isaac Sim. The research poster records occlusions, detection errors, and gripper slips as failure modes.</p>
+      <p>The paired runs with and without YOLO detections helped isolate the effect of giving a policy structured object information. The physical servo failure narrowed the evaluation to simulation, where the same pick-and-place task could be used to compare the two input conditions.</p>
       <div class="evidence-grid">
         <figure class="case-figure">
         <video controls playsinline preload="none" aria-label="Isaac Sim training and evaluation footage.">
@@ -73,6 +75,15 @@
         </video>
         <figcaption>Isaac Sim training and evaluation footage.</figcaption>
       </figure>
+      </div>
+    </section>
+    <section class="case-section" id="conference-presentation">
+      <h2>Conference presentation</h2>
+      <div class="evidence-grid">
+        <figure class="case-figure">
+          <img src="ncrc-poster-presentation.webp" alt="Two presenters standing beside their robot manipulation research poster" width="1600" height="1067" loading="lazy" decoding="async" />
+          <figcaption>Poster presentation at the 2026 National Collegiate Research Conference.</figcaption>
+        </figure>
       </div>
     </section>
     <section class="case-section">

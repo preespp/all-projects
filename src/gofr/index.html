@@ -51,10 +51,12 @@
     <section class="case-section">
       <h2>Design goal</h2>
       <p>The robot needed to coordinate a mobile base, perception, and an arm for grocery stocking and customer orders. I defined ROS 2 interfaces and four behavior-tree workflows that coordinated navigation, perception, manipulation, and recovery.</p>
+      <p>A single order depends on several steps succeeding in sequence. I used ROS 2 interfaces to define the handoffs between subsystems and behavior trees to express when the robot could advance or recover. Those boundaries gave us a way to exercise navigation, perception, or manipulation before running a full order.</p>
     </section>
     <section class="case-section">
       <h2>Arm control and calibration</h2>
       <p>I developed open-loop arm control and hand–eye calibration for the ViperX 300S. I used MoveIt 2 and RViz to work with the arm model, check motion commands, and integrate the arm into the robot’s task flow.</p>
+      <p>Perception and arm motion had to agree on where an item was. Hand–eye calibration connected the camera’s observations to the arm’s coordinate frame, so the motion workflow could use a target observed by the camera. The MoveIt 2 setup gave me a place to check the commanded motion as I integrated it with the rest of the task.</p>
       <div class="evidence-grid">
         <figure class="case-figure">
         <img src="Open_Loop_With_Moveit2.JPG" alt="ViperX arm and the MoveIt 2 interface" loading="lazy" />
@@ -80,6 +82,12 @@
     <section class="case-section">
       <h2>Ordering interface and outcome</h2>
       <p>I also built the interface that submitted customer orders as robot tasks. The team was a SICK $10K Challenge finalist and presented the project at the 2026 Capstone Design Conference.</p>
+      <div class="evidence-grid">
+        <figure class="case-figure">
+          <img src="conference-team.webp" alt="Four GOFR team members standing beside their project poster" width="1600" height="1200" loading="lazy" decoding="async" />
+          <figcaption>Four GOFR team members at the 2026 Capstone Design Conference.</figcaption>
+        </figure>
+      </div>
     </section>
     <section class="case-section">
       <h2>Project resources</h2>

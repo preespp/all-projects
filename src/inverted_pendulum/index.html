@@ -54,6 +54,7 @@
     <section class="case-section">
       <h2>Model and tuning decisions</h2>
       <p>I used the linearized model to study and tune behavior near upright, and the full nonlinear model to examine larger motions. I integrated the states numerically with RK4 and tested the response to different controller gains.</p>
+      <p>The handoff between controllers was a design problem of its own. The swing-up controller had to deliver the pendulum close enough to upright for the locally tuned PID controller to take over. Checking larger excursions in the nonlinear simulation helped evaluate the whole maneuver, including the transition into stabilization.</p>
     </section>
     <section class="case-section">
       <h2>Simulated response</h2>

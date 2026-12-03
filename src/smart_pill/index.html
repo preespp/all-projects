@@ -38,7 +38,7 @@
         <h1>Smart Pill</h1>
         <p class="case-summary">I wrote RTOS firmware for an ESP32 diagnostic capsule prototype that reported temperature, light, battery voltage, and tilt.</p>
         <dl class="case-meta">
-          <div><dt>Dates</dt><dd>Fall 2024</dd></div>
+          <div><dt>Dates</dt><dd>Sep 2024</dd></div>
         </dl>
       </div>
       <figure class="case-figure">
@@ -49,6 +49,7 @@
     <section class="case-section">
       <h2>Sensor sampling and reporting</h2>
       <p>Smart Pill was an ingestible medical sensor project built around an ESP32-based diagnostic pill concept. The system was designed to measure multiple sensor values, report them periodically, and present the data in engineering units over a serial interface.</p>
+      <p>The two-second reporting cycle gave the different sensors a common cadence. Converting the readings to engineering units before sending them over serial made the output easier to inspect on the bench, especially when checking measurements such as battery voltage from the divider.</p>
       <ul>
         <li>Developed an embedded system using ESP32 for a diagnostic pill to read, log, and display sensor data in real time.</li>
         <li>Implemented periodic two-second cycles to measure and report temperature, light levels, battery voltage, and tilt.</li>

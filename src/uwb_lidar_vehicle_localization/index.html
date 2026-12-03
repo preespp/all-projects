@@ -54,6 +54,7 @@
     <section class="case-section">
       <h2>Pose alignment and fusion</h2>
       <p>I developed C++ and ROS 2 nodes on the Jetson Nano to bring the two position estimates into the same workflow. The pipeline aligned the initial LiDAR SLAM pose to the UWB reference and published a fused position alongside the individual estimates.</p>
+      <p>The UWB anchors gave the vehicle a fixed indoor reference, while the LiDAR estimate began in its own map frame. Aligning the starting poses gave the estimates a shared reference for fusion. Publishing both inputs alongside the combined estimate made each one available for comparison during a test run.</p>
       <div class="evidence-grid">
         <figure class="case-figure">
           <img src="fusion-overview.webp" alt="Diagram with separate UWB and LiDAR inputs pointing to a fused position estimate" loading="lazy" decoding="async" />
